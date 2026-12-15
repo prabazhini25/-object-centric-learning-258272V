@@ -1,0 +1,1480 @@
+7.8s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+7.8s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+7.8s 3 0.00s - to python to disable frozen modules.
+7.8s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+8.4s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+8.4s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+8.4s 7 0.00s - to python to disable frozen modules.
+8.4s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+12.4s 9 [31mERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+12.4s 10 mne 1.13.2 requires decorator>=5.1, but you have decorator 4.4.2 which is incompatible.[0m[31m
+12.7s 11 [0mCloning into '/kaggle/tmp/steve'...
+13.3s 12 remote: Enumerating objects: 61, done.[K
+13.3s 13 remote: Counting objects:   4% (1/24)[Kremote: Counting objects:   8% (2/24)[Kremote: Counting objects:  12% (3/24)[Kremote: Counting objects:  16% (4/24)[Kremote: Counting objects:  20% (5/24)[Kremote: Counting objects:  25% (6/24)[Kremote: Counting objects:  29% (7/24)[Kremote: Counting objects:  33% (8/24)[Kremote: Counting objects:  37% (9/24)[Kremote: Counting objects:  41% (10/24)[Kremote: Counting objects:  45% (11/24)[Kremote: Counting objects:  50% (12/24)[Kremote: Counting objects:  54% (13/24)[Kremote: Counting objects:  58% (14/24)[Kremote: Counting objects:  62% (15/24)[Kremote: Counting objects:  66% (16/24)[Kremote: Counting objects:  70% (17/24)[Kremote: Counting objects:  75% (18/24)[Kremote: Counting objects:  79% (19/24)[Kremote: Counting objects:  83% (20/24)[Kremote: Counting objects:  87% (21/24)[Kremote: Counting objects:  91% (22/24)[Kremote: Counting objects:  95% (23/24)[Kremote: Counting objects: 100% (24/24)[Kremote: Counting objects: 100% (24/24), done.[K
+13.3s 14 remote: Compressing objects:   8% (1/12)[Kremote: Compressing objects:  16% (2/12)[Kremote: Compressing objects:  25% (3/12)[Kremote: Compressing objects:  33% (4/12)[Kremote: Compressing objects:  41% (5/12)[Kremote: Compressing objects:  50% (6/12)[Kremote: Compressing objects:  58% (7/12)[Kremote: Compressing objects:  66% (8/12)[Kremote: Compressing objects:  75% (9/12)[Kremote: Compressing objects:  83% (10/12)[Kremote: Compressing objects:  91% (11/12)[Kremote: Compressing objects: 100% (12/12)[Kremote: Compressing objects: 100% (12/12), done.[K
+13.3s 15 remote: Total 61 (delta 20), reused 12 (delta 12), pack-reused 37 (from 1)[K
+13.3s 16 Receiving objects:   1% (1/61)Receiving objects:   3% (2/61)Receiving objects:   4% (3/61)Receiving objects:   6% (4/61)Receiving objects:   8% (5/61)Receiving objects:   9% (6/61)Receiving objects:  11% (7/61)Receiving objects:  13% (8/61)Receiving objects:  14% (9/61)Receiving objects:  16% (10/61)Receiving objects:  18% (11/61)Receiving objects:  19% (12/61)Receiving objects:  21% (13/61)Receiving objects:  22% (14/61)Receiving objects:  24% (15/61)Receiving objects:  26% (16/61)Receiving objects:  27% (17/61)Receiving objects:  29% (18/61)Receiving objects:  31% (19/61)Receiving objects:  32% (20/61)Receiving objects:  34% (21/61)Receiving objects:  36% (22/61)Receiving objects:  37% (23/61)Receiving objects:  39% (24/61)Receiving objects:  40% (25/61)Receiving objects:  42% (26/61)Receiving objects:  44% (27/61)Receiving objects:  45% (28/61)Receiving objects:  47% (29/61)Receiving objects:  49% (30/61)Receiving objects:  50% (31/61)Receiving objects:  52% (32/61)Receiving objects:  54% (33/61)Receiving objects:  55% (34/61)Receiving objects:  57% (35/61)Receiving objects:  59% (36/61)Receiving objects:  60% (37/61)Receiving objects:  62% (38/61)Receiving objects:  63% (39/61)Receiving objects:  65% (40/61)Receiving objects:  67% (41/61)Receiving objects:  68% (42/61)Receiving objects:  70% (43/61)Receiving objects:  72% (44/61)Receiving objects:  73% (45/61)Receiving objects:  75% (46/61)Receiving objects:  77% (47/61)Receiving objects:  78% (48/61)Receiving objects:  80% (49/61)Receiving objects:  81% (50/61)Receiving objects:  83% (51/61)Receiving objects:  85% (52/61)Receiving objects:  86% (53/61)Receiving objects:  88% (54/61)Receiving objects:  90% (55/61)Receiving objects:  91% (56/61)Receiving objects:  93% (57/61)Receiving objects:  95% (58/61)Receiving objects:  96% (59/61)Receiving objects:  98% (60/61)Receiving objects: 100% (61/61)Receiving objects: 100% (61/61), 21.36 KiB | 5.34 MiB/s, done.
+13.3s 17 Resolving deltas:   0% (0/32)Resolving deltas:   3% (1/32)Resolving deltas:   9% (3/32)Resolving deltas:  12% (4/32)Resolving deltas:  15% (5/32)Resolving deltas:  21% (7/32)Resolving deltas:  25% (8/32)Resolving deltas:  28% (9/32)Resolving deltas:  31% (10/32)Resolving deltas:  34% (11/32)Resolving deltas:  37% (12/32)Resolving deltas:  40% (13/32)Resolving deltas:  43% (14/32)Resolving deltas:  46% (15/32)Resolving deltas:  50% (16/32)Resolving deltas:  53% (17/32)Resolving deltas:  59% (19/32)Resolving deltas:  62% (20/32)Resolving deltas:  65% (21/32)Resolving deltas:  68% (22/32)Resolving deltas:  71% (23/32)Resolving deltas:  75% (24/32)Resolving deltas:  78% (25/32)Resolving deltas:  81% (26/32)Resolving deltas:  84% (27/32)Resolving deltas:  87% (28/32)Resolving deltas:  93% (30/32)Resolving deltas:  96% (31/32)Resolving deltas: 100% (32/32)Resolving deltas: 100% (32/32), done.
+13.4s 18 /kaggle/tmp/steve
+41.2s 19 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+41.2s 20 I0000 00:00:1797114997.688752      74 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+54.1s 21 WARNING:absl:`FeatureConnector.dtype` is deprecated. Please change your code to use NumPy with the field `FeatureConnector.np_dtype` or use TensorFlow with the field `FeatureConnector.tf_dtype`.
+54.1s 22 WARNING:absl:`FeatureConnector.dtype` is deprecated. Please change your code to use NumPy with the field `FeatureConnector.np_dtype` or use TensorFlow with the field `FeatureConnector.tf_dtype`.
+54.1s 23 WARNING:absl:`FeatureConnector.dtype` is deprecated. Please change your code to use NumPy with the field `FeatureConnector.np_dtype` or use TensorFlow with the field `FeatureConnector.tf_dtype`.
+54.2s 24 WARNING:absl:`FeatureConnector.dtype` is deprecated. Please change your code to use NumPy with the field `FeatureConnector.np_dtype` or use TensorFlow with the field `FeatureConnector.tf_dtype`.
+54.2s 25 WARNING:absl:`FeatureConnector.dtype` is deprecated. Please change your code to use NumPy with the field `FeatureConnector.np_dtype` or use TensorFlow with the field `FeatureConnector.tf_dtype`.
+252.1s 26 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+252.1s 27 I0000 00:00:1797115208.554243     208 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+257.5s 28 WARNING:absl:`FeatureConnector.dtype` is deprecated. Please change your code to use NumPy with the field `FeatureConnector.np_dtype` or use TensorFlow with the field `FeatureConnector.tf_dtype`.
+257.6s 29 WARNING:absl:`FeatureConnector.dtype` is deprecated. Please change your code to use NumPy with the field `FeatureConnector.np_dtype` or use TensorFlow with the field `FeatureConnector.tf_dtype`.
+257.6s 30 WARNING:absl:`FeatureConnector.dtype` is deprecated. Please change your code to use NumPy with the field `FeatureConnector.np_dtype` or use TensorFlow with the field `FeatureConnector.tf_dtype`.
+257.6s 31 WARNING:absl:`FeatureConnector.dtype` is deprecated. Please change your code to use NumPy with the field `FeatureConnector.np_dtype` or use TensorFlow with the field `FeatureConnector.tf_dtype`.
+257.6s 32 WARNING:absl:`FeatureConnector.dtype` is deprecated. Please change your code to use NumPy with the field `FeatureConnector.np_dtype` or use TensorFlow with the field `FeatureConnector.tf_dtype`.
+321.0s 33 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+321.0s 34 I0000 00:00:1797115277.476330     311 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+323.2s 35 /usr/local/lib/python3.13/dist-packages/torch/functional.py:505: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at /pytorch/aten/src/ATen/native/TensorShape.cpp:4381.)
+323.2s 36 return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+326.9s 37 /usr/local/lib/python3.13/dist-packages/torch/autograd/function.py:596: UserWarning: Was asked to gather along dimension 0, but all input tensors were scalars; will instead unsqueeze and return a vector.
+326.9s 38 return super().apply(*args, **kwargs)  # type: ignore[misc]
+327.7s 39 Train Epoch:   1 [    0/  233] 	 Loss: 4566.208008 	 MSE: 2425.718262
+349.4s 40 Train Epoch:   1 [   46/  233] 	 Loss: 2494.266846 	 MSE: 352.234863
+371.7s 41 Train Epoch:   1 [   92/  233] 	 Loss: 2205.681641 	 MSE: 68.379951
+394.8s 42 Train Epoch:   1 [  138/  233] 	 Loss: 2038.013428 	 MSE: 31.366394
+418.4s 43 Train Epoch:   1 [  184/  233] 	 Loss: 1835.019165 	 MSE: 31.487694
+443.3s 44 Train Epoch:   1 [  230/  233] 	 Loss: 1737.087036 	 MSE: 28.953978
+449.9s 45 /usr/local/lib/python3.13/dist-packages/moviepy/config_defaults.py:47: SyntaxWarning: invalid escape sequence '\P'
+449.9s 46 IMAGEMAGICK_BINARY = r"C:\Program Files\ImageMagick-6.8.8-Q16\magick.exe"
+450.1s 47 /usr/local/lib/python3.13/dist-packages/moviepy/video/io/ffmpeg_reader.py:294: SyntaxWarning: invalid escape sequence '\d'
+450.1s 48 lines_video = [l for l in lines if ' Video: ' in l and re.search('\d+x\d+', l)]
+450.1s 49 /usr/local/lib/python3.13/dist-packages/moviepy/video/io/ffmpeg_reader.py:367: SyntaxWarning: invalid escape sequence '\d'
+450.1s 50 rotation_lines = [l for l in lines if 'rotate          :' in l and re.search('\d+$', l)]
+450.1s 51 /usr/local/lib/python3.13/dist-packages/moviepy/video/io/ffmpeg_reader.py:370: SyntaxWarning: invalid escape sequence '\d'
+450.1s 52 match = re.search('\d+$', rotation_line)
+450.7s 53 error: XDG_RUNTIME_DIR is invalid or not set in the environment.
+450.8s 54 ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+450.8s 55 ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+450.8s 56 ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+450.8s 57 ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+450.8s 58 ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+450.8s 59 ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+450.8s 60 ALSA lib conf.c:5731:(snd_config_expand) Evaluate error: No such file or directory
+450.8s 61 ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM default
+450.9s 62 ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+450.9s 63 ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+450.9s 64 ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+450.9s 65 ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+450.9s 66 ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+450.9s 67 ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+450.9s 68 ALSA lib conf.c:5731:(snd_config_expand) Evaluate error: No such file or directory
+450.9s 69 ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM default
+462.1s 70 ====> Epoch:   1 	 Loss = 1704.587562
+462.4s 71 ====> Best Loss = 1704.587562 @ Epoch 1
+463.2s 72 Train Epoch:   2 [    0/  233] 	 Loss: 1721.478149 	 MSE: 32.041183
+487.6s 73 Train Epoch:   2 [   46/  233] 	 Loss: 1660.091797 	 MSE: 28.048552
+511.8s 74 Train Epoch:   2 [   92/  233] 	 Loss: 1645.670288 	 MSE: 30.580452
+535.9s 75 Train Epoch:   2 [  138/  233] 	 Loss: 1627.543091 	 MSE: 26.283882
+560.2s 76 Train Epoch:   2 [  184/  233] 	 Loss: 1609.723511 	 MSE: 23.473587
+584.5s 77 Train Epoch:   2 [  230/  233] 	 Loss: 1607.087646 	 MSE: 24.941792
+601.8s 78 ====> Epoch:   2 	 Loss = 1580.735149
+602.2s 79 ====> Best Loss = 1580.735149 @ Epoch 2
+602.9s 80 Train Epoch:   3 [    0/  233] 	 Loss: 1609.644409 	 MSE: 27.895699
+627.6s 81 Train Epoch:   3 [   46/  233] 	 Loss: 1572.962402 	 MSE: 20.913147
+652.4s 82 Train Epoch:   3 [   92/  233] 	 Loss: 1552.686523 	 MSE: 19.994871
+676.4s 83 Train Epoch:   3 [  138/  233] 	 Loss: 1545.589111 	 MSE: 21.267426
+700.7s 84 Train Epoch:   3 [  184/  233] 	 Loss: 1537.983887 	 MSE: 23.386349
+725.0s 85 Train Epoch:   3 [  230/  233] 	 Loss: 1495.164917 	 MSE: 28.342842
+742.5s 86 ====> Epoch:   3 	 Loss = 1547.669226
+742.8s 87 ====> Best Loss = 1547.669226 @ Epoch 3
+743.6s 88 Train Epoch:   4 [    0/  233] 	 Loss: 1559.867554 	 MSE: 23.790998
+768.3s 89 Train Epoch:   4 [   46/  233] 	 Loss: 1522.159058 	 MSE: 20.671621
+792.4s 90 Train Epoch:   4 [   92/  233] 	 Loss: 1544.655151 	 MSE: 21.521599
+816.6s 91 Train Epoch:   4 [  138/  233] 	 Loss: 1500.372070 	 MSE: 18.991020
+840.8s 92 Train Epoch:   4 [  184/  233] 	 Loss: 1496.134155 	 MSE: 13.077782
+865.1s 93 Train Epoch:   4 [  230/  233] 	 Loss: 1499.509888 	 MSE: 15.944975
+882.5s 94 ====> Epoch:   4 	 Loss = 1460.819165
+882.8s 95 ====> Best Loss = 1460.819165 @ Epoch 4
+883.6s 96 Train Epoch:   5 [    0/  233] 	 Loss: 1468.219971 	 MSE: 17.897203
+908.9s 97 Train Epoch:   5 [   46/  233] 	 Loss: 1455.144897 	 MSE: 18.026819
+933.1s 98 Train Epoch:   5 [   92/  233] 	 Loss: 1372.314941 	 MSE: 18.905018
+957.2s 99 Train Epoch:   5 [  138/  233] 	 Loss: 1452.584473 	 MSE: 12.132763
+981.5s 100 Train Epoch:   5 [  184/  233] 	 Loss: 1378.270386 	 MSE: 16.407381
+1005.7s 101 Train Epoch:   5 [  230/  233] 	 Loss: 1418.608765 	 MSE: 15.250025
+1023.0s 102 ====> Epoch:   5 	 Loss = 1311.131237
+1023.4s 103 ====> Best Loss = 1311.131237 @ Epoch 5
+1024.1s 104 Train Epoch:   6 [    0/  233] 	 Loss: 1323.561401 	 MSE: 17.025770
+1048.9s 105 Train Epoch:   6 [   46/  233] 	 Loss: 1284.336670 	 MSE: 16.945517
+1073.1s 106 Train Epoch:   6 [   92/  233] 	 Loss: 1419.122437 	 MSE: 14.409542
+1097.2s 107 Train Epoch:   6 [  138/  233] 	 Loss: 1308.581055 	 MSE: 11.390371
+1121.4s 108 Train Epoch:   6 [  184/  233] 	 Loss: 1317.347778 	 MSE: 12.191780
+1146.2s 109 Train Epoch:   6 [  230/  233] 	 Loss: 1298.087158 	 MSE: 13.191761
+1163.6s 110 ====> Epoch:   6 	 Loss = 1237.782746
+1163.9s 111 ====> Best Loss = 1237.782746 @ Epoch 6
+1164.7s 112 Train Epoch:   7 [    0/  233] 	 Loss: 1242.571533 	 MSE: 12.298733
+1189.4s 113 Train Epoch:   7 [   46/  233] 	 Loss: 1208.062378 	 MSE: 11.105939
+1213.5s 114 Train Epoch:   7 [   92/  233] 	 Loss: 1338.452881 	 MSE: 11.124102
+1237.6s 115 Train Epoch:   7 [  138/  233] 	 Loss: 1251.261597 	 MSE: 11.182807
+1261.9s 116 Train Epoch:   7 [  184/  233] 	 Loss: 1164.703247 	 MSE: 14.365811
+1286.1s 117 Train Epoch:   7 [  230/  233] 	 Loss: 1298.063354 	 MSE: 13.138563
+1303.5s 118 ====> Epoch:   7 	 Loss = 1251.964804
+1303.8s 119 ====> Best Loss = 1237.782746 @ Epoch 6
+1304.5s 120 Train Epoch:   8 [    0/  233] 	 Loss: 1229.947510 	 MSE: 9.656531
+1329.3s 121 Train Epoch:   8 [   46/  233] 	 Loss: 1345.385132 	 MSE: 12.311635
+1353.5s 122 Train Epoch:   8 [   92/  233] 	 Loss: 1322.420288 	 MSE: 11.882351
+1377.5s 123 Train Epoch:   8 [  138/  233] 	 Loss: 1236.492432 	 MSE: 10.876497
+1401.8s 124 Train Epoch:   8 [  184/  233] 	 Loss: 1238.736084 	 MSE: 9.963475
+1426.5s 125 Train Epoch:   8 [  230/  233] 	 Loss: 1278.369141 	 MSE: 9.270922
+1444.0s 126 ====> Epoch:   8 	 Loss = 1265.717826
+1444.3s 127 ====> Best Loss = 1237.782746 @ Epoch 6
+1445.0s 128 Train Epoch:   9 [    0/  233] 	 Loss: 1278.111816 	 MSE: 11.578063
+1469.9s 129 Train Epoch:   9 [   46/  233] 	 Loss: 1178.210815 	 MSE: 16.022623
+1494.2s 130 Train Epoch:   9 [   92/  233] 	 Loss: 1221.104248 	 MSE: 9.804962
+1518.2s 131 Train Epoch:   9 [  138/  233] 	 Loss: 1241.839233 	 MSE: 10.725246
+1542.5s 132 Train Epoch:   9 [  184/  233] 	 Loss: 1350.438721 	 MSE: 10.394535
+1566.8s 133 Train Epoch:   9 [  230/  233] 	 Loss: 1296.786865 	 MSE: 9.590470
+1584.3s 134 ====> Epoch:   9 	 Loss = 1188.530200
+1584.6s 135 ====> Best Loss = 1188.530200 @ Epoch 9
+1585.4s 136 Train Epoch:  10 [    0/  233] 	 Loss: 1187.770386 	 MSE: 13.560232
+1610.2s 137 Train Epoch:  10 [   46/  233] 	 Loss: 1251.046753 	 MSE: 8.283806
+1634.4s 138 Train Epoch:  10 [   92/  233] 	 Loss: 1328.300293 	 MSE: 9.510588
+1658.5s 139 Train Epoch:  10 [  138/  233] 	 Loss: 1292.725098 	 MSE: 7.973741
+1683.3s 140 Train Epoch:  10 [  184/  233] 	 Loss: 1380.694824 	 MSE: 9.153067
+1707.5s 141 Train Epoch:  10 [  230/  233] 	 Loss: 1409.677490 	 MSE: 10.837738
+1725.0s 142 ====> Epoch:  10 	 Loss = 1353.398098
+1725.2s 143 ====> Best Loss = 1188.530200 @ Epoch 9
+1726.0s 144 Train Epoch:  11 [    0/  233] 	 Loss: 1382.772827 	 MSE: 12.145580
+1750.9s 145 Train Epoch:  11 [   46/  233] 	 Loss: 1405.721558 	 MSE: 10.545523
+1775.1s 146 Train Epoch:  11 [   92/  233] 	 Loss: 1341.144531 	 MSE: 9.922874
+1799.3s 147 Train Epoch:  11 [  138/  233] 	 Loss: 1360.093506 	 MSE: 10.251265
+1823.6s 148 Train Epoch:  11 [  184/  233] 	 Loss: 1339.626831 	 MSE: 9.001554
+1847.9s 149 Train Epoch:  11 [  230/  233] 	 Loss: 1406.666382 	 MSE: 10.901484
+1865.4s 150 ====> Epoch:  11 	 Loss = 1312.264092
+1865.6s 151 ====> Best Loss = 1188.530200 @ Epoch 9
+1866.3s 152 Train Epoch:  12 [    0/  233] 	 Loss: 1321.725830 	 MSE: 8.935461
+1891.2s 153 Train Epoch:  12 [   46/  233] 	 Loss: 1419.532471 	 MSE: 11.328281
+1915.5s 154 Train Epoch:  12 [   92/  233] 	 Loss: 1290.820801 	 MSE: 10.427008
+1940.1s 155 Train Epoch:  12 [  138/  233] 	 Loss: 1330.020142 	 MSE: 8.300423
+1964.5s 156 Train Epoch:  12 [  184/  233] 	 Loss: 1392.671509 	 MSE: 8.484828
+1988.8s 157 Train Epoch:  12 [  230/  233] 	 Loss: 1306.678833 	 MSE: 7.022482
+2006.4s 158 ====> Epoch:  12 	 Loss = 1374.472418
+2006.6s 159 ====> Best Loss = 1188.530200 @ Epoch 9
+2007.4s 160 Train Epoch:  13 [    0/  233] 	 Loss: 1368.573242 	 MSE: 9.458445
+2032.2s 161 Train Epoch:  13 [   46/  233] 	 Loss: 1338.138550 	 MSE: 7.928066
+2056.5s 162 Train Epoch:  13 [   92/  233] 	 Loss: 1331.779419 	 MSE: 8.039478
+2080.6s 163 Train Epoch:  13 [  138/  233] 	 Loss: 1369.145264 	 MSE: 8.066944
+2105.0s 164 Train Epoch:  13 [  184/  233] 	 Loss: 1376.856445 	 MSE: 8.413774
+2129.3s 165 Train Epoch:  13 [  230/  233] 	 Loss: 1324.061523 	 MSE: 8.372211
+2146.9s 166 ====> Epoch:  13 	 Loss = 1343.501404
+2147.1s 167 ====> Best Loss = 1188.530200 @ Epoch 9
+2147.9s 168 Train Epoch:  14 [    0/  233] 	 Loss: 1330.908569 	 MSE: 6.784289
+2172.7s 169 Train Epoch:  14 [   46/  233] 	 Loss: 1373.444580 	 MSE: 8.818325
+2196.9s 170 Train Epoch:  14 [   92/  233] 	 Loss: 1359.192505 	 MSE: 9.187108
+2221.6s 171 Train Epoch:  14 [  138/  233] 	 Loss: 1259.807129 	 MSE: 10.151567
+2246.0s 172 Train Epoch:  14 [  184/  233] 	 Loss: 1355.004395 	 MSE: 6.834813
+2270.3s 173 Train Epoch:  14 [  230/  233] 	 Loss: 1274.871704 	 MSE: 9.361265
+2287.9s 174 ====> Epoch:  14 	 Loss = 1360.853416
+2288.1s 175 ====> Best Loss = 1188.530200 @ Epoch 9
+2288.9s 176 Train Epoch:  15 [    0/  233] 	 Loss: 1389.569824 	 MSE: 9.287565
+2313.9s 177 Train Epoch:  15 [   46/  233] 	 Loss: 1281.320557 	 MSE: 7.772647
+2338.1s 178 Train Epoch:  15 [   92/  233] 	 Loss: 1299.074951 	 MSE: 7.186291
+2362.3s 179 Train Epoch:  15 [  138/  233] 	 Loss: 1368.816650 	 MSE: 8.843991
+2386.7s 180 Train Epoch:  15 [  184/  233] 	 Loss: 1268.077026 	 MSE: 6.584735
+2411.0s 181 Train Epoch:  15 [  230/  233] 	 Loss: 1289.544312 	 MSE: 7.519195
+2428.8s 182 ====> Epoch:  15 	 Loss = 1337.870494
+2428.9s 183 ====> Best Loss = 1188.530200 @ Epoch 9
+2429.8s 184 Train Epoch:  16 [    0/  233] 	 Loss: 1333.114990 	 MSE: 6.953623
+2454.7s 185 Train Epoch:  16 [   46/  233] 	 Loss: 1329.104370 	 MSE: 6.288567
+2479.6s 186 Train Epoch:  16 [   92/  233] 	 Loss: 1309.126343 	 MSE: 7.260606
+2503.7s 187 Train Epoch:  16 [  138/  233] 	 Loss: 1327.184937 	 MSE: 7.620487
+2528.1s 188 Train Epoch:  16 [  184/  233] 	 Loss: 1338.478882 	 MSE: 6.516027
+2552.6s 189 Train Epoch:  16 [  230/  233] 	 Loss: 1239.731934 	 MSE: 6.213161
+2570.3s 190 ====> Epoch:  16 	 Loss = 1321.548345
+2570.5s 191 ====> Best Loss = 1188.530200 @ Epoch 9
+2571.4s 192 Train Epoch:  17 [    0/  233] 	 Loss: 1329.044434 	 MSE: 8.070522
+2596.3s 193 Train Epoch:  17 [   46/  233] 	 Loss: 1269.530884 	 MSE: 7.219563
+2620.5s 194 Train Epoch:  17 [   92/  233] 	 Loss: 1274.176514 	 MSE: 7.832418
+2644.8s 195 Train Epoch:  17 [  138/  233] 	 Loss: 1330.910522 	 MSE: 8.491610
+2669.2s 196 Train Epoch:  17 [  184/  233] 	 Loss: 1272.989746 	 MSE: 6.669158
+2693.5s 197 Train Epoch:  17 [  230/  233] 	 Loss: 1259.539551 	 MSE: 6.409345
+2711.2s 198 ====> Epoch:  17 	 Loss = 1309.718806
+2711.4s 199 ====> Best Loss = 1188.530200 @ Epoch 9
+2712.2s 200 Train Epoch:  18 [    0/  233] 	 Loss: 1324.429688 	 MSE: 6.788787
+2737.6s 201 Train Epoch:  18 [   46/  233] 	 Loss: 1253.735596 	 MSE: 9.323760
+2761.9s 202 Train Epoch:  18 [   92/  233] 	 Loss: 1300.317505 	 MSE: 6.847741
+2786.1s 203 Train Epoch:  18 [  138/  233] 	 Loss: 1288.490723 	 MSE: 5.404243
+2810.6s 204 Train Epoch:  18 [  184/  233] 	 Loss: 1242.382935 	 MSE: 6.849658
+2835.0s 205 Train Epoch:  18 [  230/  233] 	 Loss: 1265.577148 	 MSE: 5.202711
+2852.8s 206 ====> Epoch:  18 	 Loss = 1274.660812
+2853.0s 207 ====> Best Loss = 1188.530200 @ Epoch 9
+2853.9s 208 Train Epoch:  19 [    0/  233] 	 Loss: 1275.170044 	 MSE: 6.713109
+2878.7s 209 Train Epoch:  19 [   46/  233] 	 Loss: 1288.173340 	 MSE: 5.962838
+2902.9s 210 Train Epoch:  19 [   92/  233] 	 Loss: 1284.941895 	 MSE: 7.252870
+2927.3s 211 Train Epoch:  19 [  138/  233] 	 Loss: 1305.629883 	 MSE: 6.241655
+2951.6s 212 Train Epoch:  19 [  184/  233] 	 Loss: 1249.351929 	 MSE: 5.915868
+2976.1s 213 Train Epoch:  19 [  230/  233] 	 Loss: 1287.713379 	 MSE: 6.063024
+2994.2s 214 ====> Epoch:  19 	 Loss = 1298.290094
+2994.4s 215 ====> Best Loss = 1188.530200 @ Epoch 9
+2995.3s 216 Train Epoch:  20 [    0/  233] 	 Loss: 1314.646484 	 MSE: 6.263469
+3020.2s 217 Train Epoch:  20 [   46/  233] 	 Loss: 1248.550537 	 MSE: 6.764184
+3044.5s 218 Train Epoch:  20 [   92/  233] 	 Loss: 1246.955322 	 MSE: 5.574508
+3068.7s 219 Train Epoch:  20 [  138/  233] 	 Loss: 1287.651245 	 MSE: 7.499465
+3093.2s 220 Train Epoch:  20 [  184/  233] 	 Loss: 1262.229736 	 MSE: 5.583467
+3117.6s 221 Train Epoch:  20 [  230/  233] 	 Loss: 1262.547974 	 MSE: 4.855161
+3135.5s 222 ====> Epoch:  20 	 Loss = 1263.123461
+3135.6s 223 ====> Best Loss = 1188.530200 @ Epoch 9
+3136.5s 224 Train Epoch:  21 [    0/  233] 	 Loss: 1262.911621 	 MSE: 6.405569
+3161.4s 225 Train Epoch:  21 [   46/  233] 	 Loss: 1294.676392 	 MSE: 7.587039
+3185.7s 226 Train Epoch:  21 [   92/  233] 	 Loss: 1249.958740 	 MSE: 5.793692
+3210.0s 227 Train Epoch:  21 [  138/  233] 	 Loss: 1261.137573 	 MSE: 6.060487
+3234.5s 228 Train Epoch:  21 [  184/  233] 	 Loss: 1222.533569 	 MSE: 4.476474
+3259.5s 229 Train Epoch:  21 [  230/  233] 	 Loss: 1231.808105 	 MSE: 6.291468
+3277.2s 230 ====> Epoch:  21 	 Loss = 1253.689013
+3277.4s 231 ====> Best Loss = 1188.530200 @ Epoch 9
+3278.3s 232 Train Epoch:  22 [    0/  233] 	 Loss: 1255.487549 	 MSE: 5.814999
+3303.2s 233 Train Epoch:  22 [   46/  233] 	 Loss: 1208.986206 	 MSE: 6.541362
+3327.5s 234 Train Epoch:  22 [   92/  233] 	 Loss: 1235.563599 	 MSE: 6.663139
+3351.7s 235 Train Epoch:  22 [  138/  233] 	 Loss: 1233.574951 	 MSE: 5.895027
+3376.2s 236 Train Epoch:  22 [  184/  233] 	 Loss: 1207.564209 	 MSE: 5.311560
+3400.6s 237 Train Epoch:  22 [  230/  233] 	 Loss: 1243.933350 	 MSE: 5.665639
+3418.3s 238 ====> Epoch:  22 	 Loss = 1204.587957
+3418.5s 239 ====> Best Loss = 1188.530200 @ Epoch 9
+3419.4s 240 Train Epoch:  23 [    0/  233] 	 Loss: 1203.453979 	 MSE: 4.984883
+3444.4s 241 Train Epoch:  23 [   46/  233] 	 Loss: 1262.742798 	 MSE: 7.077508
+3468.8s 242 Train Epoch:  23 [   92/  233] 	 Loss: 1210.521362 	 MSE: 5.359931
+3493.0s 243 Train Epoch:  23 [  138/  233] 	 Loss: 1230.254883 	 MSE: 5.187365
+3518.0s 244 Train Epoch:  23 [  184/  233] 	 Loss: 1215.390381 	 MSE: 6.490750
+3542.5s 245 Train Epoch:  23 [  230/  233] 	 Loss: 1167.890137 	 MSE: 5.974152
+3560.3s 246 ====> Epoch:  23 	 Loss = 1257.874653
+3560.6s 247 ====> Best Loss = 1188.530200 @ Epoch 9
+3561.4s 248 Train Epoch:  24 [    0/  233] 	 Loss: 1257.644287 	 MSE: 7.425559
+3586.3s 249 Train Epoch:  24 [   46/  233] 	 Loss: 1201.011719 	 MSE: 6.029052
+3610.7s 250 Train Epoch:  24 [   92/  233] 	 Loss: 1172.850342 	 MSE: 8.040828
+3635.0s 251 Train Epoch:  24 [  138/  233] 	 Loss: 1244.879761 	 MSE: 6.587283
+3659.4s 252 Train Epoch:  24 [  184/  233] 	 Loss: 1252.977295 	 MSE: 6.458976
+3683.9s 253 Train Epoch:  24 [  230/  233] 	 Loss: 1202.164917 	 MSE: 5.950290
+3701.7s 254 ====> Epoch:  24 	 Loss = 1230.132570
+3701.9s 255 ====> Best Loss = 1188.530200 @ Epoch 9
+3702.8s 256 Train Epoch:  25 [    0/  233] 	 Loss: 1232.960327 	 MSE: 6.856323
+3727.8s 257 Train Epoch:  25 [   46/  233] 	 Loss: 1203.808594 	 MSE: 6.017859
+3752.1s 258 Train Epoch:  25 [   92/  233] 	 Loss: 1180.277222 	 MSE: 5.083634
+3776.9s 259 Train Epoch:  25 [  138/  233] 	 Loss: 1202.941650 	 MSE: 5.982859
+3801.3s 260 Train Epoch:  25 [  184/  233] 	 Loss: 1212.324951 	 MSE: 5.221040
+3825.8s 261 Train Epoch:  25 [  230/  233] 	 Loss: 1187.604858 	 MSE: 6.012378
+3843.5s 262 ====> Epoch:  25 	 Loss = 1222.086499
+3843.7s 263 ====> Best Loss = 1188.530200 @ Epoch 9
+3844.5s 264 Train Epoch:  26 [    0/  233] 	 Loss: 1219.864014 	 MSE: 6.314424
+3869.5s 265 Train Epoch:  26 [   46/  233] 	 Loss: 1184.970703 	 MSE: 4.532935
+3893.8s 266 Train Epoch:  26 [   92/  233] 	 Loss: 1181.220093 	 MSE: 7.151687
+3918.0s 267 Train Epoch:  26 [  138/  233] 	 Loss: 1205.428833 	 MSE: 5.610717
+3942.5s 268 Train Epoch:  26 [  184/  233] 	 Loss: 1175.579224 	 MSE: 5.500255
+3966.9s 269 Train Epoch:  26 [  230/  233] 	 Loss: 1187.192505 	 MSE: 5.486920
+3984.7s 270 ====> Epoch:  26 	 Loss = 1203.498187
+3984.9s 271 ====> Best Loss = 1188.530200 @ Epoch 9
+3985.8s 272 Train Epoch:  27 [    0/  233] 	 Loss: 1195.386719 	 MSE: 5.044999
+4010.7s 273 Train Epoch:  27 [   46/  233] 	 Loss: 1163.544800 	 MSE: 6.603331
+4035.6s 274 Train Epoch:  27 [   92/  233] 	 Loss: 1189.541870 	 MSE: 5.017745
+4059.9s 275 Train Epoch:  27 [  138/  233] 	 Loss: 1203.308472 	 MSE: 5.476189
+4084.5s 276 Train Epoch:  27 [  184/  233] 	 Loss: 1173.542236 	 MSE: 4.969770
+4108.8s 277 Train Epoch:  27 [  230/  233] 	 Loss: 1189.302246 	 MSE: 6.154651
+4126.6s 278 ====> Epoch:  27 	 Loss = 1165.192147
+4126.9s 279 ====> Best Loss = 1165.192147 @ Epoch 27
+4127.7s 280 Train Epoch:  28 [    0/  233] 	 Loss: 1177.808228 	 MSE: 5.714558
+4152.7s 281 Train Epoch:  28 [   46/  233] 	 Loss: 1176.774170 	 MSE: 6.629318
+4177.1s 282 Train Epoch:  28 [   92/  233] 	 Loss: 1146.392456 	 MSE: 5.768649
+4201.3s 283 Train Epoch:  28 [  138/  233] 	 Loss: 1172.809082 	 MSE: 6.490474
+4225.8s 284 Train Epoch:  28 [  184/  233] 	 Loss: 1167.814575 	 MSE: 5.371906
+4250.3s 285 Train Epoch:  28 [  230/  233] 	 Loss: 1146.371582 	 MSE: 5.461002
+4267.9s 286 ====> Epoch:  28 	 Loss = 1162.794496
+4268.2s 287 ====> Best Loss = 1162.794496 @ Epoch 28
+4269.2s 288 Train Epoch:  29 [    0/  233] 	 Loss: 1165.265259 	 MSE: 5.238932
+4294.1s 289 Train Epoch:  29 [   46/  233] 	 Loss: 1145.917969 	 MSE: 5.891429
+4319.0s 290 Train Epoch:  29 [   92/  233] 	 Loss: 1159.894653 	 MSE: 6.155465
+4343.2s 291 Train Epoch:  29 [  138/  233] 	 Loss: 1134.636841 	 MSE: 5.133658
+4367.7s 292 Train Epoch:  29 [  184/  233] 	 Loss: 1162.645874 	 MSE: 5.096526
+4392.3s 293 Train Epoch:  29 [  230/  233] 	 Loss: 1123.402710 	 MSE: 5.118584
+4410.3s 294 ====> Epoch:  29 	 Loss = 1154.128849
+4410.6s 295 ====> Best Loss = 1154.128849 @ Epoch 29
+4411.6s 296 Train Epoch:  30 [    0/  233] 	 Loss: 1170.224976 	 MSE: 7.250280
+4436.6s 297 Train Epoch:  30 [   46/  233] 	 Loss: 1135.138062 	 MSE: 5.351404
+4460.8s 298 Train Epoch:  30 [   92/  233] 	 Loss: 1125.087280 	 MSE: 4.311152
+4485.1s 299 Train Epoch:  30 [  138/  233] 	 Loss: 1128.767090 	 MSE: 5.300264
+4509.7s 300 Train Epoch:  30 [  184/  233] 	 Loss: 1133.962769 	 MSE: 4.466475
+4534.2s 301 Train Epoch:  30 [  230/  233] 	 Loss: 1135.094727 	 MSE: 5.629847
+4552.1s 302 ====> Epoch:  30 	 Loss = 1125.894729
+4552.5s 303 ====> Best Loss = 1125.894729 @ Epoch 30
+4553.3s 304 Train Epoch:  31 [    0/  233] 	 Loss: 1139.805786 	 MSE: 5.725936
+4578.9s 305 Train Epoch:  31 [   46/  233] 	 Loss: 1125.601807 	 MSE: 4.666975
+4603.2s 306 Train Epoch:  31 [   92/  233] 	 Loss: 1142.176270 	 MSE: 6.286845
+4627.5s 307 Train Epoch:  31 [  138/  233] 	 Loss: 1131.846924 	 MSE: 5.217481
+4652.0s 308 Train Epoch:  31 [  184/  233] 	 Loss: 1134.890015 	 MSE: 6.241551
+4676.5s 309 Train Epoch:  31 [  230/  233] 	 Loss: 1084.817871 	 MSE: 6.110257
+4694.4s 310 ====> Epoch:  31 	 Loss = 1110.363640
+4694.7s 311 ====> Best Loss = 1110.363640 @ Epoch 31
+4695.6s 312 Train Epoch:  32 [    0/  233] 	 Loss: 1113.657227 	 MSE: 5.096927
+4720.6s 313 Train Epoch:  32 [   46/  233] 	 Loss: 1090.366089 	 MSE: 5.716937
+4745.0s 314 Train Epoch:  32 [   92/  233] 	 Loss: 1088.302612 	 MSE: 5.581404
+4769.3s 315 Train Epoch:  32 [  138/  233] 	 Loss: 1128.812622 	 MSE: 5.245519
+4793.8s 316 Train Epoch:  32 [  184/  233] 	 Loss: 1102.286621 	 MSE: 5.679735
+4818.4s 317 Train Epoch:  32 [  230/  233] 	 Loss: 1090.188110 	 MSE: 4.859979
+4836.9s 318 ====> Epoch:  32 	 Loss = 1099.757187
+4837.2s 319 ====> Best Loss = 1099.757187 @ Epoch 32
+4838.2s 320 Train Epoch:  33 [    0/  233] 	 Loss: 1101.205444 	 MSE: 5.109420
+4863.1s 321 Train Epoch:  33 [   46/  233] 	 Loss: 1090.630493 	 MSE: 5.958588
+4887.4s 322 Train Epoch:  33 [   92/  233] 	 Loss: 1102.276611 	 MSE: 5.158907
+4911.8s 323 Train Epoch:  33 [  138/  233] 	 Loss: 1130.315918 	 MSE: 5.620857
+4936.2s 324 Train Epoch:  33 [  184/  233] 	 Loss: 1095.397339 	 MSE: 4.782138
+4960.7s 325 Train Epoch:  33 [  230/  233] 	 Loss: 1108.904541 	 MSE: 5.569333
+4978.7s 326 ====> Epoch:  33 	 Loss = 1077.182037
+4979.0s 327 ====> Best Loss = 1077.182037 @ Epoch 33
+4980.0s 328 Train Epoch:  34 [    0/  233] 	 Loss: 1095.038452 	 MSE: 5.714735
+5004.9s 329 Train Epoch:  34 [   46/  233] 	 Loss: 1093.124146 	 MSE: 6.835835
+5029.2s 330 Train Epoch:  34 [   92/  233] 	 Loss: 1059.365723 	 MSE: 4.640082
+5053.4s 331 Train Epoch:  34 [  138/  233] 	 Loss: 1088.200684 	 MSE: 5.442893
+5078.0s 332 Train Epoch:  34 [  184/  233] 	 Loss: 1074.868896 	 MSE: 4.652987
+5102.9s 333 Train Epoch:  34 [  230/  233] 	 Loss: 1063.450195 	 MSE: 4.249053
+5120.9s 334 ====> Epoch:  34 	 Loss = 1060.469674
+5121.2s 335 ====> Best Loss = 1060.469674 @ Epoch 34
+5122.2s 336 Train Epoch:  35 [    0/  233] 	 Loss: 1075.368896 	 MSE: 3.581040
+5147.1s 337 Train Epoch:  35 [   46/  233] 	 Loss: 1039.576538 	 MSE: 4.457914
+5171.5s 338 Train Epoch:  35 [   92/  233] 	 Loss: 1036.604858 	 MSE: 5.638852
+5195.8s 339 Train Epoch:  35 [  138/  233] 	 Loss: 1056.789917 	 MSE: 5.424037
+5220.4s 340 Train Epoch:  35 [  184/  233] 	 Loss: 1055.660645 	 MSE: 4.549630
+5244.9s 341 Train Epoch:  35 [  230/  233] 	 Loss: 1057.550903 	 MSE: 5.234866
+5262.7s 342 ====> Epoch:  35 	 Loss = 1036.062528
+5263.0s 343 ====> Best Loss = 1036.062528 @ Epoch 35
+5264.0s 344 Train Epoch:  36 [    0/  233] 	 Loss: 1033.745483 	 MSE: 5.266500
+5289.0s 345 Train Epoch:  36 [   46/  233] 	 Loss: 1046.132568 	 MSE: 4.377639
+5313.4s 346 Train Epoch:  36 [   92/  233] 	 Loss: 1055.714111 	 MSE: 5.411319
+5337.7s 347 Train Epoch:  36 [  138/  233] 	 Loss: 1035.714111 	 MSE: 4.979475
+5362.7s 348 Train Epoch:  36 [  184/  233] 	 Loss: 1029.719604 	 MSE: 5.373139
+5387.3s 349 Train Epoch:  36 [  230/  233] 	 Loss: 1031.042725 	 MSE: 4.272974
+5405.2s 350 ====> Epoch:  36 	 Loss = 1004.176727
+5405.5s 351 ====> Best Loss = 1004.176727 @ Epoch 36
+5406.5s 352 Train Epoch:  37 [    0/  233] 	 Loss: 1004.009521 	 MSE: 5.741512
+5431.4s 353 Train Epoch:  37 [   46/  233] 	 Loss: 1023.112976 	 MSE: 5.034132
+5455.7s 354 Train Epoch:  37 [   92/  233] 	 Loss: 1019.367188 	 MSE: 5.268986
+5480.0s 355 Train Epoch:  37 [  138/  233] 	 Loss: 1041.324097 	 MSE: 6.115620
+5504.6s 356 Train Epoch:  37 [  184/  233] 	 Loss: 1027.018677 	 MSE: 4.653932
+5529.0s 357 Train Epoch:  37 [  230/  233] 	 Loss: 1005.238708 	 MSE: 5.867519
+5547.0s 358 ====> Epoch:  37 	 Loss = 1010.505973
+5547.2s 359 ====> Best Loss = 1004.176727 @ Epoch 36
+5548.2s 360 Train Epoch:  38 [    0/  233] 	 Loss: 1024.785034 	 MSE: 4.843948
+5573.2s 361 Train Epoch:  38 [   46/  233] 	 Loss: 1017.259277 	 MSE: 5.011790
+5597.5s 362 Train Epoch:  38 [   92/  233] 	 Loss: 1004.285522 	 MSE: 5.181753
+5622.3s 363 Train Epoch:  38 [  138/  233] 	 Loss: 1002.788696 	 MSE: 5.348643
+5646.9s 364 Train Epoch:  38 [  184/  233] 	 Loss: 978.552551 	 MSE: 5.573184
+5671.3s 365 Train Epoch:  38 [  230/  233] 	 Loss: 990.419434 	 MSE: 5.312070
+5689.1s 366 ====> Epoch:  38 	 Loss = 981.614612
+5689.4s 367 ====> Best Loss = 981.614612 @ Epoch 38
+5690.3s 368 Train Epoch:  39 [    0/  233] 	 Loss: 1003.576294 	 MSE: 4.544646
+5715.4s 369 Train Epoch:  39 [   46/  233] 	 Loss: 990.947021 	 MSE: 4.815213
+5739.8s 370 Train Epoch:  39 [   92/  233] 	 Loss: 985.916382 	 MSE: 5.214224
+5764.1s 371 Train Epoch:  39 [  138/  233] 	 Loss: 996.618591 	 MSE: 5.276939
+5788.5s 372 Train Epoch:  39 [  184/  233] 	 Loss: 981.834351 	 MSE: 4.212022
+5813.0s 373 Train Epoch:  39 [  230/  233] 	 Loss: 1000.587585 	 MSE: 4.542124
+5831.0s 374 ====> Epoch:  39 	 Loss = 989.061412
+5831.2s 375 ====> Best Loss = 981.614612 @ Epoch 38
+5832.1s 376 Train Epoch:  40 [    0/  233] 	 Loss: 989.835693 	 MSE: 5.081523
+5857.1s 377 Train Epoch:  40 [   46/  233] 	 Loss: 983.153442 	 MSE: 5.778832
+5882.0s 378 Train Epoch:  40 [   92/  233] 	 Loss: 995.385681 	 MSE: 4.157072
+5906.3s 379 Train Epoch:  40 [  138/  233] 	 Loss: 987.442627 	 MSE: 4.808669
+5930.9s 380 Train Epoch:  40 [  184/  233] 	 Loss: 990.250000 	 MSE: 4.323983
+5955.3s 381 Train Epoch:  40 [  230/  233] 	 Loss: 999.206116 	 MSE: 4.684564
+5973.2s 382 ====> Epoch:  40 	 Loss = 979.331903
+5973.5s 383 ====> Best Loss = 979.331903 @ Epoch 40
+5974.5s 384 Train Epoch:  41 [    0/  233] 	 Loss: 986.942688 	 MSE: 4.871492
+5999.5s 385 Train Epoch:  41 [   46/  233] 	 Loss: 997.918823 	 MSE: 5.796865
+6023.9s 386 Train Epoch:  41 [   92/  233] 	 Loss: 994.436646 	 MSE: 4.667227
+6048.1s 387 Train Epoch:  41 [  138/  233] 	 Loss: 969.755249 	 MSE: 3.556763
+6072.6s 388 Train Epoch:  41 [  184/  233] 	 Loss: 956.181213 	 MSE: 4.623018
+6097.2s 389 Train Epoch:  41 [  230/  233] 	 Loss: 961.898682 	 MSE: 5.002611
+6115.2s 390 ====> Epoch:  41 	 Loss = 953.142739
+6115.5s 391 ====> Best Loss = 953.142739 @ Epoch 41
+6116.4s 392 Train Epoch:  42 [    0/  233] 	 Loss: 959.991516 	 MSE: 4.263124
+6141.4s 393 Train Epoch:  42 [   46/  233] 	 Loss: 939.199341 	 MSE: 4.187531
+6166.2s 394 Train Epoch:  42 [   92/  233] 	 Loss: 962.310303 	 MSE: 5.673192
+6190.6s 395 Train Epoch:  42 [  138/  233] 	 Loss: 949.594238 	 MSE: 4.175534
+6215.1s 396 Train Epoch:  42 [  184/  233] 	 Loss: 927.756042 	 MSE: 4.872292
+6239.5s 397 Train Epoch:  42 [  230/  233] 	 Loss: 942.991211 	 MSE: 4.922898
+6257.6s 398 ====> Epoch:  42 	 Loss = 928.325262
+6257.9s 399 ====> Best Loss = 928.325262 @ Epoch 42
+6258.9s 400 Train Epoch:  43 [    0/  233] 	 Loss: 933.880371 	 MSE: 3.734581
+6283.8s 401 Train Epoch:  43 [   46/  233] 	 Loss: 935.179016 	 MSE: 4.684875
+6308.1s 402 Train Epoch:  43 [   92/  233] 	 Loss: 898.979736 	 MSE: 4.507141
+6332.4s 403 Train Epoch:  43 [  138/  233] 	 Loss: 925.257019 	 MSE: 4.366039
+6357.0s 404 Train Epoch:  43 [  184/  233] 	 Loss: 915.408020 	 MSE: 4.182179
+6381.5s 405 Train Epoch:  43 [  230/  233] 	 Loss: 916.894043 	 MSE: 5.578339
+6399.4s 406 ====> Epoch:  43 	 Loss = 906.401938
+6399.8s 407 ====> Best Loss = 906.401938 @ Epoch 43
+6400.7s 408 Train Epoch:  44 [    0/  233] 	 Loss: 914.726929 	 MSE: 3.804619
+6426.3s 409 Train Epoch:  44 [   46/  233] 	 Loss: 911.840820 	 MSE: 5.052702
+6450.6s 410 Train Epoch:  44 [   92/  233] 	 Loss: 929.790222 	 MSE: 5.221618
+6474.8s 411 Train Epoch:  44 [  138/  233] 	 Loss: 926.225159 	 MSE: 5.001812
+6499.5s 412 Train Epoch:  44 [  184/  233] 	 Loss: 906.296936 	 MSE: 4.651105
+6523.9s 413 Train Epoch:  44 [  230/  233] 	 Loss: 893.285461 	 MSE: 3.866709
+6541.9s 414 ====> Epoch:  44 	 Loss = 896.003988
+6542.3s 415 ====> Best Loss = 896.003988 @ Epoch 44
+6543.3s 416 Train Epoch:  45 [    0/  233] 	 Loss: 906.217590 	 MSE: 4.646659
+6568.2s 417 Train Epoch:  45 [   46/  233] 	 Loss: 925.583801 	 MSE: 5.048711
+6592.6s 418 Train Epoch:  45 [   92/  233] 	 Loss: 894.946045 	 MSE: 4.935270
+6616.9s 419 Train Epoch:  45 [  138/  233] 	 Loss: 904.821960 	 MSE: 5.235070
+6641.4s 420 Train Epoch:  45 [  184/  233] 	 Loss: 926.714783 	 MSE: 4.361482
+6666.4s 421 Train Epoch:  45 [  230/  233] 	 Loss: 915.675842 	 MSE: 5.038898
+6684.4s 422 ====> Epoch:  45 	 Loss = 895.131467
+6684.7s 423 ====> Best Loss = 895.131467 @ Epoch 45
+6685.7s 424 Train Epoch:  46 [    0/  233] 	 Loss: 894.464355 	 MSE: 4.866774
+6710.7s 425 Train Epoch:  46 [   46/  233] 	 Loss: 886.918274 	 MSE: 4.674966
+6735.0s 426 Train Epoch:  46 [   92/  233] 	 Loss: 903.510315 	 MSE: 4.798913
+6759.4s 427 Train Epoch:  46 [  138/  233] 	 Loss: 888.618896 	 MSE: 3.940424
+6784.0s 428 Train Epoch:  46 [  184/  233] 	 Loss: 879.532715 	 MSE: 5.897196
+6808.4s 429 Train Epoch:  46 [  230/  233] 	 Loss: 895.716003 	 MSE: 4.612573
+6826.5s 430 ====> Epoch:  46 	 Loss = 881.379588
+6826.8s 431 ====> Best Loss = 881.379588 @ Epoch 46
+6827.8s 432 Train Epoch:  47 [    0/  233] 	 Loss: 901.870178 	 MSE: 6.181800
+6852.7s 433 Train Epoch:  47 [   46/  233] 	 Loss: 898.193298 	 MSE: 4.792035
+6877.1s 434 Train Epoch:  47 [   92/  233] 	 Loss: 868.699585 	 MSE: 4.632086
+6901.4s 435 Train Epoch:  47 [  138/  233] 	 Loss: 869.662598 	 MSE: 4.790280
+6925.8s 436 Train Epoch:  47 [  184/  233] 	 Loss: 870.649902 	 MSE: 4.137312
+6950.9s 437 Train Epoch:  47 [  230/  233] 	 Loss: 872.409241 	 MSE: 4.397458
+6968.9s 438 ====> Epoch:  47 	 Loss = 871.751209
+6969.3s 439 ====> Best Loss = 871.751209 @ Epoch 47
+6970.3s 440 Train Epoch:  48 [    0/  233] 	 Loss: 876.708374 	 MSE: 4.482171
+6995.2s 441 Train Epoch:  48 [   46/  233] 	 Loss: 859.245544 	 MSE: 4.063787
+7019.6s 442 Train Epoch:  48 [   92/  233] 	 Loss: 856.314758 	 MSE: 4.072181
+7043.9s 443 Train Epoch:  48 [  138/  233] 	 Loss: 864.972595 	 MSE: 4.627403
+7068.4s 444 Train Epoch:  48 [  184/  233] 	 Loss: 872.764221 	 MSE: 4.855927
+7092.9s 445 Train Epoch:  48 [  230/  233] 	 Loss: 873.558350 	 MSE: 5.321307
+7111.1s 446 ====> Epoch:  48 	 Loss = 860.894313
+7111.4s 447 ====> Best Loss = 860.894313 @ Epoch 48
+7112.4s 448 Train Epoch:  49 [    0/  233] 	 Loss: 856.522583 	 MSE: 3.311496
+7137.4s 449 Train Epoch:  49 [   46/  233] 	 Loss: 863.606812 	 MSE: 4.977026
+7161.7s 450 Train Epoch:  49 [   92/  233] 	 Loss: 868.425171 	 MSE: 5.326036
+7186.0s 451 Train Epoch:  49 [  138/  233] 	 Loss: 844.658386 	 MSE: 4.087609
+7211.0s 452 Train Epoch:  49 [  184/  233] 	 Loss: 854.778870 	 MSE: 4.521322
+7235.6s 453 Train Epoch:  49 [  230/  233] 	 Loss: 847.040283 	 MSE: 3.920857
+7253.8s 454 ====> Epoch:  49 	 Loss = 840.495060
+7254.1s 455 ====> Best Loss = 840.495060 @ Epoch 49
+7255.1s 456 Train Epoch:  50 [    0/  233] 	 Loss: 847.833069 	 MSE: 4.589634
+7280.1s 457 Train Epoch:  50 [   46/  233] 	 Loss: 830.033264 	 MSE: 4.227703
+7304.4s 458 Train Epoch:  50 [   92/  233] 	 Loss: 838.652954 	 MSE: 4.680990
+7328.8s 459 Train Epoch:  50 [  138/  233] 	 Loss: 831.683350 	 MSE: 4.844076
+7353.4s 460 Train Epoch:  50 [  184/  233] 	 Loss: 828.682007 	 MSE: 3.897556
+7377.8s 461 Train Epoch:  50 [  230/  233] 	 Loss: 837.268250 	 MSE: 4.235960
+7395.9s 462 ====> Epoch:  50 	 Loss = 836.213237
+7396.2s 463 ====> Best Loss = 836.213237 @ Epoch 50
+7397.3s 464 Train Epoch:  51 [    0/  233] 	 Loss: 850.927673 	 MSE: 4.803051
+7422.3s 465 Train Epoch:  51 [   46/  233] 	 Loss: 821.220459 	 MSE: 4.823103
+7446.6s 466 Train Epoch:  51 [   92/  233] 	 Loss: 841.507690 	 MSE: 4.031287
+7471.4s 467 Train Epoch:  51 [  138/  233] 	 Loss: 833.030151 	 MSE: 4.878066
+7496.0s 468 Train Epoch:  51 [  184/  233] 	 Loss: 826.518372 	 MSE: 4.464511
+7520.5s 469 Train Epoch:  51 [  230/  233] 	 Loss: 825.106750 	 MSE: 4.316512
+7538.6s 470 ====> Epoch:  51 	 Loss = 816.456621
+7544.4s 471 ====> Best Loss = 816.456621 @ Epoch 51
+7545.4s 472 Train Epoch:  52 [    0/  233] 	 Loss: 823.376892 	 MSE: 6.297170
+7570.4s 473 Train Epoch:  52 [   46/  233] 	 Loss: 829.338867 	 MSE: 4.138404
+7594.9s 474 Train Epoch:  52 [   92/  233] 	 Loss: 836.784546 	 MSE: 5.075066
+7619.1s 475 Train Epoch:  52 [  138/  233] 	 Loss: 830.705383 	 MSE: 4.473156
+7643.5s 476 Train Epoch:  52 [  184/  233] 	 Loss: 802.983093 	 MSE: 3.949795
+7668.1s 477 Train Epoch:  52 [  230/  233] 	 Loss: 806.546936 	 MSE: 4.882131
+7686.2s 478 ====> Epoch:  52 	 Loss = 793.362406
+7692.0s 479 ====> Best Loss = 793.362406 @ Epoch 52
+7693.1s 480 Train Epoch:  53 [    0/  233] 	 Loss: 797.525574 	 MSE: 5.311962
+7718.1s 481 Train Epoch:  53 [   46/  233] 	 Loss: 823.729614 	 MSE: 4.756204
+7743.3s 482 Train Epoch:  53 [   92/  233] 	 Loss: 795.406250 	 MSE: 4.681007
+7767.4s 483 Train Epoch:  53 [  138/  233] 	 Loss: 804.231567 	 MSE: 5.174412
+7791.8s 484 Train Epoch:  53 [  184/  233] 	 Loss: 807.734680 	 MSE: 6.665433
+7816.4s 485 Train Epoch:  53 [  230/  233] 	 Loss: 796.173340 	 MSE: 3.756474
+7834.5s 486 ====> Epoch:  53 	 Loss = 790.442058
+7840.3s 487 ====> Best Loss = 790.442058 @ Epoch 53
+7841.4s 488 Train Epoch:  54 [    0/  233] 	 Loss: 791.604431 	 MSE: 4.535708
+7866.4s 489 Train Epoch:  54 [   46/  233] 	 Loss: 794.951721 	 MSE: 4.800236
+7891.0s 490 Train Epoch:  54 [   92/  233] 	 Loss: 784.042969 	 MSE: 4.958969
+7915.2s 491 Train Epoch:  54 [  138/  233] 	 Loss: 809.988098 	 MSE: 4.404368
+7939.7s 492 Train Epoch:  54 [  184/  233] 	 Loss: 777.184143 	 MSE: 4.465528
+7964.3s 493 Train Epoch:  54 [  230/  233] 	 Loss: 783.112732 	 MSE: 5.402305
+7982.4s 494 ====> Epoch:  54 	 Loss = 784.312697
+7988.2s 495 ====> Best Loss = 784.312697 @ Epoch 54
+7989.3s 496 Train Epoch:  55 [    0/  233] 	 Loss: 786.144897 	 MSE: 5.721826
+8014.9s 497 Train Epoch:  55 [   46/  233] 	 Loss: 780.049988 	 MSE: 4.341173
+8039.5s 498 Train Epoch:  55 [   92/  233] 	 Loss: 785.142090 	 MSE: 4.396461
+8063.7s 499 Train Epoch:  55 [  138/  233] 	 Loss: 775.236633 	 MSE: 5.331344
+8088.1s 500 Train Epoch:  55 [  184/  233] 	 Loss: 787.992004 	 MSE: 4.449409
+8112.8s 501 Train Epoch:  55 [  230/  233] 	 Loss: 747.378113 	 MSE: 3.141541
+8131.1s 502 ====> Epoch:  55 	 Loss = 755.608325
+8136.8s 503 ====> Best Loss = 755.608325 @ Epoch 55
+8138.0s 504 Train Epoch:  56 [    0/  233] 	 Loss: 752.095032 	 MSE: 3.622670
+8163.0s 505 Train Epoch:  56 [   46/  233] 	 Loss: 773.296326 	 MSE: 4.337836
+8187.6s 506 Train Epoch:  56 [   92/  233] 	 Loss: 768.376282 	 MSE: 3.686499
+8211.9s 507 Train Epoch:  56 [  138/  233] 	 Loss: 779.225830 	 MSE: 6.285651
+8236.3s 508 Train Epoch:  56 [  184/  233] 	 Loss: 762.039246 	 MSE: 4.022031
+8260.9s 509 Train Epoch:  56 [  230/  233] 	 Loss: 770.140259 	 MSE: 4.220800
+8279.1s 510 ====> Epoch:  56 	 Loss = 761.657756
+8279.3s 511 ====> Best Loss = 755.608325 @ Epoch 55
+8280.4s 512 Train Epoch:  57 [    0/  233] 	 Loss: 775.320496 	 MSE: 5.151683
+8305.9s 513 Train Epoch:  57 [   46/  233] 	 Loss: 769.569397 	 MSE: 4.776395
+8330.2s 514 Train Epoch:  57 [   92/  233] 	 Loss: 755.567139 	 MSE: 4.598755
+8354.5s 515 Train Epoch:  57 [  138/  233] 	 Loss: 778.859009 	 MSE: 5.163501
+8379.0s 516 Train Epoch:  57 [  184/  233] 	 Loss: 769.866821 	 MSE: 4.222587
+8403.3s 517 Train Epoch:  57 [  230/  233] 	 Loss: 732.053345 	 MSE: 3.218765
+8421.4s 518 ====> Epoch:  57 	 Loss = 742.045955
+8427.1s 519 ====> Best Loss = 742.045955 @ Epoch 57
+8428.3s 520 Train Epoch:  58 [    0/  233] 	 Loss: 761.955383 	 MSE: 4.472572
+8453.3s 521 Train Epoch:  58 [   46/  233] 	 Loss: 760.231567 	 MSE: 4.503427
+8478.0s 522 Train Epoch:  58 [   92/  233] 	 Loss: 743.940247 	 MSE: 4.847703
+8502.1s 523 Train Epoch:  58 [  138/  233] 	 Loss: 752.602356 	 MSE: 4.873816
+8526.4s 524 Train Epoch:  58 [  184/  233] 	 Loss: 750.470886 	 MSE: 3.823528
+8551.7s 525 Train Epoch:  58 [  230/  233] 	 Loss: 725.465820 	 MSE: 3.674098
+8569.9s 526 ====> Epoch:  58 	 Loss = 726.998209
+8575.6s 527 ====> Best Loss = 726.998209 @ Epoch 58
+8576.8s 528 Train Epoch:  59 [    0/  233] 	 Loss: 723.734009 	 MSE: 3.548645
+8601.8s 529 Train Epoch:  59 [   46/  233] 	 Loss: 745.291321 	 MSE: 6.209586
+8626.5s 530 Train Epoch:  59 [   92/  233] 	 Loss: 752.269897 	 MSE: 5.234103
+8650.6s 531 Train Epoch:  59 [  138/  233] 	 Loss: 751.453979 	 MSE: 4.260841
+8674.9s 532 Train Epoch:  59 [  184/  233] 	 Loss: 721.195679 	 MSE: 4.436012
+8699.5s 533 Train Epoch:  59 [  230/  233] 	 Loss: 737.764282 	 MSE: 4.045024
+8717.9s 534 ====> Epoch:  59 	 Loss = 734.960208
+8718.1s 535 ====> Best Loss = 726.998209 @ Epoch 58
+8719.1s 536 Train Epoch:  60 [    0/  233] 	 Loss: 731.978638 	 MSE: 4.181995
+8744.1s 537 Train Epoch:  60 [   46/  233] 	 Loss: 725.766907 	 MSE: 4.552044
+8768.5s 538 Train Epoch:  60 [   92/  233] 	 Loss: 721.440125 	 MSE: 4.162427
+8792.8s 539 Train Epoch:  60 [  138/  233] 	 Loss: 764.177368 	 MSE: 6.202151
+8817.7s 540 Train Epoch:  60 [  184/  233] 	 Loss: 742.242676 	 MSE: 4.462100
+8842.3s 541 Train Epoch:  60 [  230/  233] 	 Loss: 728.651611 	 MSE: 4.009410
+8860.5s 542 ====> Epoch:  60 	 Loss = 731.907782
+8860.7s 543 ====> Best Loss = 726.998209 @ Epoch 58
+8861.8s 544 Train Epoch:  61 [    0/  233] 	 Loss: 733.539185 	 MSE: 4.302349
+8886.8s 545 Train Epoch:  61 [   46/  233] 	 Loss: 735.081177 	 MSE: 4.209929
+8911.1s 546 Train Epoch:  61 [   92/  233] 	 Loss: 733.667114 	 MSE: 5.352039
+8935.4s 547 Train Epoch:  61 [  138/  233] 	 Loss: 721.320557 	 MSE: 3.995379
+8959.9s 548 Train Epoch:  61 [  184/  233] 	 Loss: 729.642517 	 MSE: 4.999430
+8984.3s 549 Train Epoch:  61 [  230/  233] 	 Loss: 708.229126 	 MSE: 4.797305
+9002.7s 550 ====> Epoch:  61 	 Loss = 688.001711
+9008.5s 551 ====> Best Loss = 688.001711 @ Epoch 61
+9009.6s 552 Train Epoch:  62 [    0/  233] 	 Loss: 690.672607 	 MSE: 3.882799
+9034.6s 553 Train Epoch:  62 [   46/  233] 	 Loss: 714.510864 	 MSE: 4.135094
+9059.3s 554 Train Epoch:  62 [   92/  233] 	 Loss: 717.466248 	 MSE: 4.152906
+9083.9s 555 Train Epoch:  62 [  138/  233] 	 Loss: 730.087891 	 MSE: 4.776829
+9108.3s 556 Train Epoch:  62 [  184/  233] 	 Loss: 720.713745 	 MSE: 5.153172
+9132.9s 557 Train Epoch:  62 [  230/  233] 	 Loss: 730.077209 	 MSE: 4.979899
+9151.2s 558 ====> Epoch:  62 	 Loss = 698.831887
+9151.4s 559 ====> Best Loss = 688.001711 @ Epoch 61
+9152.5s 560 Train Epoch:  63 [    0/  233] 	 Loss: 714.162659 	 MSE: 4.907918
+9177.4s 561 Train Epoch:  63 [   46/  233] 	 Loss: 720.540161 	 MSE: 5.591207
+9201.7s 562 Train Epoch:  63 [   92/  233] 	 Loss: 709.774536 	 MSE: 4.500641
+9226.0s 563 Train Epoch:  63 [  138/  233] 	 Loss: 715.611084 	 MSE: 4.414570
+9250.5s 564 Train Epoch:  63 [  184/  233] 	 Loss: 672.180603 	 MSE: 3.213296
+9274.9s 565 Train Epoch:  63 [  230/  233] 	 Loss: 701.005737 	 MSE: 4.328075
+9293.2s 566 ====> Epoch:  63 	 Loss = 694.316449
+9293.4s 567 ====> Best Loss = 688.001711 @ Epoch 61
+9294.5s 568 Train Epoch:  64 [    0/  233] 	 Loss: 695.052307 	 MSE: 4.434378
+9319.5s 569 Train Epoch:  64 [   46/  233] 	 Loss: 711.791260 	 MSE: 4.591210
+9344.3s 570 Train Epoch:  64 [   92/  233] 	 Loss: 663.795837 	 MSE: 4.168056
+9368.7s 571 Train Epoch:  64 [  138/  233] 	 Loss: 671.575134 	 MSE: 3.868861
+9393.2s 572 Train Epoch:  64 [  184/  233] 	 Loss: 692.338379 	 MSE: 4.138662
+9417.5s 573 Train Epoch:  64 [  230/  233] 	 Loss: 690.345947 	 MSE: 4.528960
+9435.8s 574 ====> Epoch:  64 	 Loss = 682.609989
+9441.6s 575 ====> Best Loss = 682.609989 @ Epoch 64
+9442.8s 576 Train Epoch:  65 [    0/  233] 	 Loss: 691.968262 	 MSE: 4.923450
+9467.8s 577 Train Epoch:  65 [   46/  233] 	 Loss: 664.255981 	 MSE: 4.247915
+9492.5s 578 Train Epoch:  65 [   92/  233] 	 Loss: 665.469788 	 MSE: 3.574001
+9516.7s 579 Train Epoch:  65 [  138/  233] 	 Loss: 671.132751 	 MSE: 3.850605
+9541.1s 580 Train Epoch:  65 [  184/  233] 	 Loss: 688.423279 	 MSE: 6.015061
+9565.6s 581 Train Epoch:  65 [  230/  233] 	 Loss: 693.733337 	 MSE: 4.572211
+9584.0s 582 ====> Epoch:  65 	 Loss = 677.593582
+9589.7s 583 ====> Best Loss = 677.593582 @ Epoch 65
+9590.9s 584 Train Epoch:  66 [    0/  233] 	 Loss: 672.779480 	 MSE: 3.557691
+9615.9s 585 Train Epoch:  66 [   46/  233] 	 Loss: 667.139587 	 MSE: 4.418452
+9641.1s 586 Train Epoch:  66 [   92/  233] 	 Loss: 650.226196 	 MSE: 3.768354
+9665.3s 587 Train Epoch:  66 [  138/  233] 	 Loss: 659.428528 	 MSE: 4.046565
+9689.6s 588 Train Epoch:  66 [  184/  233] 	 Loss: 666.993042 	 MSE: 5.085240
+9714.2s 589 Train Epoch:  66 [  230/  233] 	 Loss: 657.385925 	 MSE: 3.909887
+9732.4s 590 ====> Epoch:  66 	 Loss = 667.303475
+9738.2s 591 ====> Best Loss = 667.303475 @ Epoch 66
+9739.3s 592 Train Epoch:  67 [    0/  233] 	 Loss: 675.960388 	 MSE: 3.967329
+9764.4s 593 Train Epoch:  67 [   46/  233] 	 Loss: 658.719604 	 MSE: 4.447015
+9788.9s 594 Train Epoch:  67 [   92/  233] 	 Loss: 667.300964 	 MSE: 4.361883
+9813.0s 595 Train Epoch:  67 [  138/  233] 	 Loss: 680.086792 	 MSE: 4.667860
+9837.4s 596 Train Epoch:  67 [  184/  233] 	 Loss: 652.269897 	 MSE: 4.493301
+9862.0s 597 Train Epoch:  67 [  230/  233] 	 Loss: 667.568420 	 MSE: 4.487056
+9880.2s 598 ====> Epoch:  67 	 Loss = 645.417445
+9886.0s 599 ====> Best Loss = 645.417445 @ Epoch 67
+9887.1s 600 Train Epoch:  68 [    0/  233] 	 Loss: 650.882263 	 MSE: 4.037330
+9912.6s 601 Train Epoch:  68 [   46/  233] 	 Loss: 667.808960 	 MSE: 4.716830
+9937.1s 602 Train Epoch:  68 [   92/  233] 	 Loss: 635.413025 	 MSE: 3.694625
+9961.2s 603 Train Epoch:  68 [  138/  233] 	 Loss: 646.814575 	 MSE: 3.402969
+9985.6s 604 Train Epoch:  68 [  184/  233] 	 Loss: 640.754333 	 MSE: 4.023339
+10010.0s 605 Train Epoch:  68 [  230/  233] 	 Loss: 631.129272 	 MSE: 3.904147
+10028.3s 606 ====> Epoch:  68 	 Loss = 640.203623
+10034.1s 607 ====> Best Loss = 640.203623 @ Epoch 68
+10035.2s 608 Train Epoch:  69 [    0/  233] 	 Loss: 654.936218 	 MSE: 4.171979
+10060.1s 609 Train Epoch:  69 [   46/  233] 	 Loss: 634.786804 	 MSE: 4.351393
+10084.7s 610 Train Epoch:  69 [   92/  233] 	 Loss: 657.853455 	 MSE: 4.637488
+10108.8s 611 Train Epoch:  69 [  138/  233] 	 Loss: 645.178772 	 MSE: 4.811890
+10133.1s 612 Train Epoch:  69 [  184/  233] 	 Loss: 657.237549 	 MSE: 4.446923
+10158.2s 613 Train Epoch:  69 [  230/  233] 	 Loss: 653.431763 	 MSE: 4.162324
+10176.6s 614 ====> Epoch:  69 	 Loss = 628.451762
+10182.3s 615 ====> Best Loss = 628.451762 @ Epoch 69
+10183.5s 616 Train Epoch:  70 [    0/  233] 	 Loss: 624.146606 	 MSE: 3.659880
+10208.7s 617 Train Epoch:  70 [   46/  233] 	 Loss: 602.051758 	 MSE: 4.190054
+10233.4s 618 Train Epoch:  70 [   92/  233] 	 Loss: 645.182251 	 MSE: 4.395078
+10257.3s 619 Train Epoch:  70 [  138/  233] 	 Loss: 639.224121 	 MSE: 5.091932
+10281.6s 620 Train Epoch:  70 [  184/  233] 	 Loss: 627.518799 	 MSE: 4.194102
+10306.3s 621 Train Epoch:  70 [  230/  233] 	 Loss: 635.249756 	 MSE: 3.978044
+10324.5s 622 ====> Epoch:  70 	 Loss = 627.293419
+10330.3s 623 ====> Best Loss = 627.293419 @ Epoch 70
+10331.5s 624 Train Epoch:  71 [    0/  233] 	 Loss: 635.637695 	 MSE: 4.561990
+10356.5s 625 Train Epoch:  71 [   46/  233] 	 Loss: 640.304932 	 MSE: 4.584938
+10381.1s 626 Train Epoch:  71 [   92/  233] 	 Loss: 629.870667 	 MSE: 4.048538
+10405.3s 627 Train Epoch:  71 [  138/  233] 	 Loss: 621.999939 	 MSE: 4.849932
+10430.2s 628 Train Epoch:  71 [  184/  233] 	 Loss: 627.084900 	 MSE: 4.822696
+10454.7s 629 Train Epoch:  71 [  230/  233] 	 Loss: 617.243469 	 MSE: 3.945841
+10472.9s 630 ====> Epoch:  71 	 Loss = 609.812441
+10478.7s 631 ====> Best Loss = 609.812441 @ Epoch 71
+10479.9s 632 Train Epoch:  72 [    0/  233] 	 Loss: 610.999817 	 MSE: 3.753312
+10504.9s 633 Train Epoch:  72 [   46/  233] 	 Loss: 621.901184 	 MSE: 3.676085
+10529.6s 634 Train Epoch:  72 [   92/  233] 	 Loss: 611.252136 	 MSE: 3.206371
+10553.7s 635 Train Epoch:  72 [  138/  233] 	 Loss: 616.639282 	 MSE: 4.624648
+10578.1s 636 Train Epoch:  72 [  184/  233] 	 Loss: 624.701599 	 MSE: 4.281295
+10602.6s 637 Train Epoch:  72 [  230/  233] 	 Loss: 618.102417 	 MSE: 3.896120
+10620.9s 638 ====> Epoch:  72 	 Loss = 613.063523
+10621.1s 639 ====> Best Loss = 609.812441 @ Epoch 71
+10622.2s 640 Train Epoch:  73 [    0/  233] 	 Loss: 629.098083 	 MSE: 4.512280
+10647.2s 641 Train Epoch:  73 [   46/  233] 	 Loss: 614.393982 	 MSE: 4.633885
+10671.5s 642 Train Epoch:  73 [   92/  233] 	 Loss: 586.796936 	 MSE: 3.540820
+10696.3s 643 Train Epoch:  73 [  138/  233] 	 Loss: 619.451599 	 MSE: 4.231033
+10720.7s 644 Train Epoch:  73 [  184/  233] 	 Loss: 635.508606 	 MSE: 5.482471
+10745.2s 645 Train Epoch:  73 [  230/  233] 	 Loss: 583.782959 	 MSE: 4.310810
+10763.7s 646 ====> Epoch:  73 	 Loss = 585.371588
+10769.4s 647 ====> Best Loss = 585.371588 @ Epoch 73
+10770.6s 648 Train Epoch:  74 [    0/  233] 	 Loss: 590.964355 	 MSE: 4.392805
+10795.6s 649 Train Epoch:  74 [   46/  233] 	 Loss: 612.710938 	 MSE: 4.162490
+10820.2s 650 Train Epoch:  74 [   92/  233] 	 Loss: 576.731445 	 MSE: 3.909537
+10844.3s 651 Train Epoch:  74 [  138/  233] 	 Loss: 625.474121 	 MSE: 4.349459
+10868.6s 652 Train Epoch:  74 [  184/  233] 	 Loss: 623.969360 	 MSE: 6.618001
+10893.2s 653 Train Epoch:  74 [  230/  233] 	 Loss: 588.644043 	 MSE: 4.338626
+10911.6s 654 ====> Epoch:  74 	 Loss = 591.551927
+10911.8s 655 ====> Best Loss = 585.371588 @ Epoch 73
+10913.0s 656 Train Epoch:  75 [    0/  233] 	 Loss: 602.803955 	 MSE: 4.469933
+10937.9s 657 Train Epoch:  75 [   46/  233] 	 Loss: 583.132507 	 MSE: 4.779380
+10962.2s 658 Train Epoch:  75 [   92/  233] 	 Loss: 615.982727 	 MSE: 5.196074
+10987.0s 659 Train Epoch:  75 [  138/  233] 	 Loss: 607.189087 	 MSE: 4.338336
+11011.4s 660 Train Epoch:  75 [  184/  233] 	 Loss: 620.246460 	 MSE: 5.304086
+11035.8s 661 Train Epoch:  75 [  230/  233] 	 Loss: 591.654846 	 MSE: 5.568560
+11054.3s 662 ====> Epoch:  75 	 Loss = 578.014799
+11060.0s 663 ====> Best Loss = 578.014799 @ Epoch 75
+11061.3s 664 Train Epoch:  76 [    0/  233] 	 Loss: 598.685730 	 MSE: 6.188960
+11086.3s 665 Train Epoch:  76 [   46/  233] 	 Loss: 585.208801 	 MSE: 3.662024
+11110.9s 666 Train Epoch:  76 [   92/  233] 	 Loss: 595.454224 	 MSE: 4.703022
+11134.9s 667 Train Epoch:  76 [  138/  233] 	 Loss: 582.664429 	 MSE: 4.585325
+11159.1s 668 Train Epoch:  76 [  184/  233] 	 Loss: 578.516968 	 MSE: 4.004005
+11183.7s 669 Train Epoch:  76 [  230/  233] 	 Loss: 576.234558 	 MSE: 3.899928
+11202.2s 670 ====> Epoch:  76 	 Loss = 561.947324
+11208.0s 671 ====> Best Loss = 561.947324 @ Epoch 76
+11209.2s 672 Train Epoch:  77 [    0/  233] 	 Loss: 569.468445 	 MSE: 4.850530
+11234.1s 673 Train Epoch:  77 [   46/  233] 	 Loss: 556.624939 	 MSE: 3.798280
+11259.3s 674 Train Epoch:  77 [   92/  233] 	 Loss: 561.182312 	 MSE: 3.643074
+11283.4s 675 Train Epoch:  77 [  138/  233] 	 Loss: 565.855835 	 MSE: 4.048319
+11307.7s 676 Train Epoch:  77 [  184/  233] 	 Loss: 580.417114 	 MSE: 4.522842
+11332.3s 677 Train Epoch:  77 [  230/  233] 	 Loss: 576.173889 	 MSE: 4.814861
+11350.7s 678 ====> Epoch:  77 	 Loss = 559.456884
+11356.5s 679 ====> Best Loss = 559.456884 @ Epoch 77
+11357.7s 680 Train Epoch:  78 [    0/  233] 	 Loss: 560.858032 	 MSE: 4.422995
+11382.7s 681 Train Epoch:  78 [   46/  233] 	 Loss: 576.741333 	 MSE: 4.100544
+11407.3s 682 Train Epoch:  78 [   92/  233] 	 Loss: 571.102234 	 MSE: 5.240173
+11431.5s 683 Train Epoch:  78 [  138/  233] 	 Loss: 589.095764 	 MSE: 4.260315
+11455.8s 684 Train Epoch:  78 [  184/  233] 	 Loss: 541.599915 	 MSE: 3.638940
+11480.3s 685 Train Epoch:  78 [  230/  233] 	 Loss: 565.532166 	 MSE: 4.506701
+11498.8s 686 ====> Epoch:  78 	 Loss = 569.660798
+11499.0s 687 ====> Best Loss = 559.456884 @ Epoch 77
+11500.1s 688 Train Epoch:  79 [    0/  233] 	 Loss: 563.718079 	 MSE: 3.939003
+11525.6s 689 Train Epoch:  79 [   46/  233] 	 Loss: 555.927612 	 MSE: 5.288407
+11550.0s 690 Train Epoch:  79 [   92/  233] 	 Loss: 559.838623 	 MSE: 4.193494
+11574.2s 691 Train Epoch:  79 [  138/  233] 	 Loss: 549.324463 	 MSE: 3.498883
+11598.5s 692 Train Epoch:  79 [  184/  233] 	 Loss: 541.964722 	 MSE: 4.047561
+11623.0s 693 Train Epoch:  79 [  230/  233] 	 Loss: 564.347412 	 MSE: 4.650631
+11641.4s 694 ====> Epoch:  79 	 Loss = 549.930513
+11647.2s 695 ====> Best Loss = 549.930513 @ Epoch 79
+11648.5s 696 Train Epoch:  80 [    0/  233] 	 Loss: 548.321289 	 MSE: 3.649040
+11673.5s 697 Train Epoch:  80 [   46/  233] 	 Loss: 561.313110 	 MSE: 4.447758
+11698.1s 698 Train Epoch:  80 [   92/  233] 	 Loss: 529.003540 	 MSE: 3.145721
+11722.2s 699 Train Epoch:  80 [  138/  233] 	 Loss: 567.344482 	 MSE: 5.820211
+11746.5s 700 Train Epoch:  80 [  184/  233] 	 Loss: 547.041809 	 MSE: 4.292325
+11771.7s 701 Train Epoch:  80 [  230/  233] 	 Loss: 525.867981 	 MSE: 3.393056
+11790.2s 702 ====> Epoch:  80 	 Loss = 530.291350
+11796.0s 703 ====> Best Loss = 530.291350 @ Epoch 80
+11797.2s 704 Train Epoch:  81 [    0/  233] 	 Loss: 531.437805 	 MSE: 4.407484
+11822.2s 705 Train Epoch:  81 [   46/  233] 	 Loss: 537.710938 	 MSE: 4.263077
+11846.8s 706 Train Epoch:  81 [   92/  233] 	 Loss: 531.808105 	 MSE: 4.277446
+11871.0s 707 Train Epoch:  81 [  138/  233] 	 Loss: 550.769104 	 MSE: 4.249068
+11895.5s 708 Train Epoch:  81 [  184/  233] 	 Loss: 567.478516 	 MSE: 5.298615
+11920.0s 709 Train Epoch:  81 [  230/  233] 	 Loss: 552.966248 	 MSE: 4.838648
+11938.3s 710 ====> Epoch:  81 	 Loss = 552.389557
+11938.5s 711 ====> Best Loss = 530.291350 @ Epoch 80
+11939.6s 712 Train Epoch:  82 [    0/  233] 	 Loss: 547.277893 	 MSE: 4.334529
+11964.5s 713 Train Epoch:  82 [   46/  233] 	 Loss: 569.515869 	 MSE: 4.686797
+11989.0s 714 Train Epoch:  82 [   92/  233] 	 Loss: 541.685181 	 MSE: 4.186046
+12013.3s 715 Train Epoch:  82 [  138/  233] 	 Loss: 523.815918 	 MSE: 4.081297
+12037.5s 716 Train Epoch:  82 [  184/  233] 	 Loss: 541.498596 	 MSE: 5.118207
+12062.5s 717 Train Epoch:  82 [  230/  233] 	 Loss: 534.287842 	 MSE: 4.280762
+12081.2s 718 ====> Epoch:  82 	 Loss = 533.751181
+12081.4s 719 ====> Best Loss = 530.291350 @ Epoch 80
+12082.6s 720 Train Epoch:  83 [    0/  233] 	 Loss: 540.760132 	 MSE: 4.611549
+12107.5s 721 Train Epoch:  83 [   46/  233] 	 Loss: 527.348633 	 MSE: 4.742189
+12131.8s 722 Train Epoch:  83 [   92/  233] 	 Loss: 534.555298 	 MSE: 4.900876
+12156.0s 723 Train Epoch:  83 [  138/  233] 	 Loss: 527.804749 	 MSE: 4.326138
+12180.4s 724 Train Epoch:  83 [  184/  233] 	 Loss: 509.671417 	 MSE: 3.953149
+12204.8s 725 Train Epoch:  83 [  230/  233] 	 Loss: 547.615173 	 MSE: 4.184237
+12223.4s 726 ====> Epoch:  83 	 Loss = 525.883577
+12229.1s 727 ====> Best Loss = 525.883577 @ Epoch 83
+12230.4s 728 Train Epoch:  84 [    0/  233] 	 Loss: 550.841492 	 MSE: 5.710507
+12255.4s 729 Train Epoch:  84 [   46/  233] 	 Loss: 506.632324 	 MSE: 3.528734
+12280.0s 730 Train Epoch:  84 [   92/  233] 	 Loss: 532.233459 	 MSE: 4.428171
+12304.7s 731 Train Epoch:  84 [  138/  233] 	 Loss: 527.640381 	 MSE: 4.258770
+12329.0s 732 Train Epoch:  84 [  184/  233] 	 Loss: 506.387665 	 MSE: 3.490130
+12353.5s 733 Train Epoch:  84 [  230/  233] 	 Loss: 545.990173 	 MSE: 4.480645
+12372.0s 734 ====> Epoch:  84 	 Loss = 526.709139
+12372.2s 735 ====> Best Loss = 525.883577 @ Epoch 83
+12373.4s 736 Train Epoch:  85 [    0/  233] 	 Loss: 532.786499 	 MSE: 4.551253
+12398.3s 737 Train Epoch:  85 [   46/  233] 	 Loss: 518.952271 	 MSE: 4.501168
+12422.5s 738 Train Epoch:  85 [   92/  233] 	 Loss: 515.879395 	 MSE: 4.175279
+12446.7s 739 Train Epoch:  85 [  138/  233] 	 Loss: 499.352844 	 MSE: 4.243440
+12471.1s 740 Train Epoch:  85 [  184/  233] 	 Loss: 519.854309 	 MSE: 4.745057
+12495.4s 741 Train Epoch:  85 [  230/  233] 	 Loss: 506.442688 	 MSE: 4.410755
+12513.9s 742 ====> Epoch:  85 	 Loss = 495.618815
+12519.8s 743 ====> Best Loss = 495.618815 @ Epoch 85
+12521.0s 744 Train Epoch:  86 [    0/  233] 	 Loss: 485.892548 	 MSE: 3.600911
+12546.0s 745 Train Epoch:  86 [   46/  233] 	 Loss: 497.309784 	 MSE: 3.658958
+12570.6s 746 Train Epoch:  86 [   92/  233] 	 Loss: 512.238831 	 MSE: 4.238941
+12595.3s 747 Train Epoch:  86 [  138/  233] 	 Loss: 493.933624 	 MSE: 4.007182
+12619.6s 748 Train Epoch:  86 [  184/  233] 	 Loss: 516.831543 	 MSE: 4.657852
+12644.1s 749 Train Epoch:  86 [  230/  233] 	 Loss: 487.632568 	 MSE: 3.843856
+12662.5s 750 ====> Epoch:  86 	 Loss = 487.505699
+12668.4s 751 ====> Best Loss = 487.505699 @ Epoch 86
+12669.6s 752 Train Epoch:  87 [    0/  233] 	 Loss: 505.267334 	 MSE: 4.592999
+12694.5s 753 Train Epoch:  87 [   46/  233] 	 Loss: 490.299011 	 MSE: 4.056514
+12719.1s 754 Train Epoch:  87 [   92/  233] 	 Loss: 500.361786 	 MSE: 5.027801
+12743.3s 755 Train Epoch:  87 [  138/  233] 	 Loss: 516.977844 	 MSE: 4.727651
+12767.6s 756 Train Epoch:  87 [  184/  233] 	 Loss: 489.590790 	 MSE: 3.793355
+12792.0s 757 Train Epoch:  87 [  230/  233] 	 Loss: 487.761414 	 MSE: 3.978195
+12810.5s 758 ====> Epoch:  87 	 Loss = 486.814752
+12816.3s 759 ====> Best Loss = 486.814752 @ Epoch 87
+12817.5s 760 Train Epoch:  88 [    0/  233] 	 Loss: 495.898041 	 MSE: 4.539299
+12842.5s 761 Train Epoch:  88 [   46/  233] 	 Loss: 499.665833 	 MSE: 4.179755
+12867.6s 762 Train Epoch:  88 [   92/  233] 	 Loss: 496.313416 	 MSE: 4.331250
+12891.8s 763 Train Epoch:  88 [  138/  233] 	 Loss: 486.711090 	 MSE: 4.179254
+12916.1s 764 Train Epoch:  88 [  184/  233] 	 Loss: 499.036621 	 MSE: 3.855540
+12940.4s 765 Train Epoch:  88 [  230/  233] 	 Loss: 479.816345 	 MSE: 4.049400
+12959.0s 766 ====> Epoch:  88 	 Loss = 486.474665
+12964.7s 767 ====> Best Loss = 486.474665 @ Epoch 88
+12966.1s 768 Train Epoch:  89 [    0/  233] 	 Loss: 494.707703 	 MSE: 4.815543
+12991.1s 769 Train Epoch:  89 [   46/  233] 	 Loss: 489.915436 	 MSE: 3.947956
+13015.5s 770 Train Epoch:  89 [   92/  233] 	 Loss: 487.873871 	 MSE: 4.642303
+13039.6s 771 Train Epoch:  89 [  138/  233] 	 Loss: 486.123016 	 MSE: 4.215252
+13064.0s 772 Train Epoch:  89 [  184/  233] 	 Loss: 463.799957 	 MSE: 5.221958
+13088.4s 773 Train Epoch:  89 [  230/  233] 	 Loss: 459.691315 	 MSE: 4.096535
+13107.0s 774 ====> Epoch:  89 	 Loss = 471.009879
+13112.7s 775 ====> Best Loss = 471.009879 @ Epoch 89
+13114.0s 776 Train Epoch:  90 [    0/  233] 	 Loss: 455.950073 	 MSE: 3.637781
+13139.4s 777 Train Epoch:  90 [   46/  233] 	 Loss: 496.917908 	 MSE: 4.374382
+13164.0s 778 Train Epoch:  90 [   92/  233] 	 Loss: 467.665283 	 MSE: 4.332211
+13188.0s 779 Train Epoch:  90 [  138/  233] 	 Loss: 490.006836 	 MSE: 4.985765
+13212.3s 780 Train Epoch:  90 [  184/  233] 	 Loss: 498.275574 	 MSE: 4.350973
+13236.8s 781 Train Epoch:  90 [  230/  233] 	 Loss: 482.316589 	 MSE: 4.980594
+13255.3s 782 ====> Epoch:  90 	 Loss = 459.158093
+13261.0s 783 ====> Best Loss = 459.158093 @ Epoch 90
+13262.4s 784 Train Epoch:  91 [    0/  233] 	 Loss: 454.195282 	 MSE: 4.439161
+13287.2s 785 Train Epoch:  91 [   46/  233] 	 Loss: 450.388794 	 MSE: 3.446705
+13311.8s 786 Train Epoch:  91 [   92/  233] 	 Loss: 480.565277 	 MSE: 4.639299
+13335.8s 787 Train Epoch:  91 [  138/  233] 	 Loss: 474.656403 	 MSE: 4.779335
+13360.0s 788 Train Epoch:  91 [  184/  233] 	 Loss: 473.742950 	 MSE: 4.232753
+13384.5s 789 Train Epoch:  91 [  230/  233] 	 Loss: 437.830139 	 MSE: 2.863518
+13403.6s 790 ====> Epoch:  91 	 Loss = 453.943825
+13409.3s 791 ====> Best Loss = 453.943825 @ Epoch 91
+13410.6s 792 Train Epoch:  92 [    0/  233] 	 Loss: 448.971680 	 MSE: 4.189078
+13435.5s 793 Train Epoch:  92 [   46/  233] 	 Loss: 464.152069 	 MSE: 4.401414
+13460.1s 794 Train Epoch:  92 [   92/  233] 	 Loss: 465.660187 	 MSE: 4.303373
+13484.0s 795 Train Epoch:  92 [  138/  233] 	 Loss: 468.647522 	 MSE: 4.329084
+13508.1s 796 Train Epoch:  92 [  184/  233] 	 Loss: 440.335236 	 MSE: 4.219123
+13532.6s 797 Train Epoch:  92 [  230/  233] 	 Loss: 441.199524 	 MSE: 4.130629
+13551.2s 798 ====> Epoch:  92 	 Loss = 463.631439
+13551.4s 799 ====> Best Loss = 453.943825 @ Epoch 91
+13552.6s 800 Train Epoch:  93 [    0/  233] 	 Loss: 477.444641 	 MSE: 4.717410
+13577.5s 801 Train Epoch:  93 [   46/  233] 	 Loss: 441.734833 	 MSE: 4.017284
+13601.8s 802 Train Epoch:  93 [   92/  233] 	 Loss: 449.195831 	 MSE: 4.687908
+13626.1s 803 Train Epoch:  93 [  138/  233] 	 Loss: 451.319153 	 MSE: 4.234321
+13650.4s 804 Train Epoch:  93 [  184/  233] 	 Loss: 460.267212 	 MSE: 4.916195
+13675.3s 805 Train Epoch:  93 [  230/  233] 	 Loss: 452.778229 	 MSE: 5.359662
+13693.8s 806 ====> Epoch:  93 	 Loss = 452.597416
+13699.5s 807 ====> Best Loss = 452.597416 @ Epoch 93
+13700.8s 808 Train Epoch:  94 [    0/  233] 	 Loss: 452.727692 	 MSE: 5.207447
+13725.8s 809 Train Epoch:  94 [   46/  233] 	 Loss: 459.067596 	 MSE: 5.174525
+13750.3s 810 Train Epoch:  94 [   92/  233] 	 Loss: 433.923431 	 MSE: 3.745019
+13774.2s 811 Train Epoch:  94 [  138/  233] 	 Loss: 468.411560 	 MSE: 4.134875
+13798.4s 812 Train Epoch:  94 [  184/  233] 	 Loss: 458.684875 	 MSE: 4.123167
+13822.8s 813 Train Epoch:  94 [  230/  233] 	 Loss: 416.365723 	 MSE: 3.028308
+13841.3s 814 ====> Epoch:  94 	 Loss = 437.231197
+13847.1s 815 ====> Best Loss = 437.231197 @ Epoch 94
+13848.5s 816 Train Epoch:  95 [    0/  233] 	 Loss: 436.040894 	 MSE: 4.242244
+13873.4s 817 Train Epoch:  95 [   46/  233] 	 Loss: 457.931244 	 MSE: 4.994082
+13897.9s 818 Train Epoch:  95 [   92/  233] 	 Loss: 437.279816 	 MSE: 4.119955
+13921.9s 819 Train Epoch:  95 [  138/  233] 	 Loss: 421.859070 	 MSE: 3.564764
+13946.6s 820 Train Epoch:  95 [  184/  233] 	 Loss: 472.031860 	 MSE: 4.886710
+13971.1s 821 Train Epoch:  95 [  230/  233] 	 Loss: 449.823181 	 MSE: 4.789495
+13989.6s 822 ====> Epoch:  95 	 Loss = 441.621802
+13989.8s 823 ====> Best Loss = 437.231197 @ Epoch 94
+13991.1s 824 Train Epoch:  96 [    0/  233] 	 Loss: 447.437317 	 MSE: 4.102282
+14016.0s 825 Train Epoch:  96 [   46/  233] 	 Loss: 448.674530 	 MSE: 4.197915
+14040.2s 826 Train Epoch:  96 [   92/  233] 	 Loss: 442.007172 	 MSE: 5.116434
+14064.3s 827 Train Epoch:  96 [  138/  233] 	 Loss: 444.052856 	 MSE: 5.009208
+14088.6s 828 Train Epoch:  96 [  184/  233] 	 Loss: 411.199921 	 MSE: 3.096675
+14112.9s 829 Train Epoch:  96 [  230/  233] 	 Loss: 440.424225 	 MSE: 4.839498
+14131.5s 830 ====> Epoch:  96 	 Loss = 436.951682
+14137.3s 831 ====> Best Loss = 436.951682 @ Epoch 96
+14138.6s 832 Train Epoch:  97 [    0/  233] 	 Loss: 464.132416 	 MSE: 4.843569
+14163.6s 833 Train Epoch:  97 [   46/  233] 	 Loss: 442.634369 	 MSE: 4.267785
+14188.1s 834 Train Epoch:  97 [   92/  233] 	 Loss: 429.058044 	 MSE: 4.363526
+14212.6s 835 Train Epoch:  97 [  138/  233] 	 Loss: 427.932709 	 MSE: 5.714083
+14236.7s 836 Train Epoch:  97 [  184/  233] 	 Loss: 427.080444 	 MSE: 4.386875
+14261.1s 837 Train Epoch:  97 [  230/  233] 	 Loss: 404.983490 	 MSE: 4.394023
+14279.6s 838 ====> Epoch:  97 	 Loss = 435.665383
+14285.3s 839 ====> Best Loss = 435.665383 @ Epoch 97
+14286.7s 840 Train Epoch:  98 [    0/  233] 	 Loss: 429.877502 	 MSE: 6.002927
+14311.6s 841 Train Epoch:  98 [   46/  233] 	 Loss: 413.127075 	 MSE: 4.335475
+14336.1s 842 Train Epoch:  98 [   92/  233] 	 Loss: 399.530945 	 MSE: 3.802377
+14360.1s 843 Train Epoch:  98 [  138/  233] 	 Loss: 429.899475 	 MSE: 4.890854
+14384.1s 844 Train Epoch:  98 [  184/  233] 	 Loss: 423.301270 	 MSE: 4.224815
+14408.7s 845 Train Epoch:  98 [  230/  233] 	 Loss: 413.089264 	 MSE: 4.845004
+14427.3s 846 ====> Epoch:  98 	 Loss = 407.163808
+14433.2s 847 ====> Best Loss = 407.163808 @ Epoch 98
+14434.5s 848 Train Epoch:  99 [    0/  233] 	 Loss: 411.092834 	 MSE: 4.524106
+14459.3s 849 Train Epoch:  99 [   46/  233] 	 Loss: 431.433990 	 MSE: 5.076640
+14483.7s 850 Train Epoch:  99 [   92/  233] 	 Loss: 404.478638 	 MSE: 4.338181
+14508.2s 851 Train Epoch:  99 [  138/  233] 	 Loss: 414.308014 	 MSE: 4.940890
+14532.5s 852 Train Epoch:  99 [  184/  233] 	 Loss: 462.887573 	 MSE: 4.788464
+14556.9s 853 Train Epoch:  99 [  230/  233] 	 Loss: 392.353699 	 MSE: 3.895632
+14575.4s 854 ====> Epoch:  99 	 Loss = 407.695961
+14575.6s 855 ====> Best Loss = 407.163808 @ Epoch 98
+14576.9s 856 Train Epoch: 100 [    0/  233] 	 Loss: 422.359711 	 MSE: 5.002401
+14601.7s 857 Train Epoch: 100 [   46/  233] 	 Loss: 405.892822 	 MSE: 4.249184
+14626.0s 858 Train Epoch: 100 [   92/  233] 	 Loss: 438.010986 	 MSE: 4.683594
+14650.1s 859 Train Epoch: 100 [  138/  233] 	 Loss: 416.935760 	 MSE: 4.205015
+14674.3s 860 Train Epoch: 100 [  184/  233] 	 Loss: 414.584900 	 MSE: 4.052248
+14698.5s 861 Train Epoch: 100 [  230/  233] 	 Loss: 425.702515 	 MSE: 4.116644
+14717.2s 862 ====> Epoch: 100 	 Loss = 417.447205
+14717.4s 863 ====> Best Loss = 407.163808 @ Epoch 98
+14718.6s 864 Train Epoch: 101 [    0/  233] 	 Loss: 420.248657 	 MSE: 4.010149
+14743.5s 865 Train Epoch: 101 [   46/  233] 	 Loss: 430.622894 	 MSE: 4.483120
+14768.2s 866 Train Epoch: 101 [   92/  233] 	 Loss: 390.087555 	 MSE: 3.857630
+14792.4s 867 Train Epoch: 101 [  138/  233] 	 Loss: 419.072357 	 MSE: 4.513836
+14816.5s 868 Train Epoch: 101 [  184/  233] 	 Loss: 421.685059 	 MSE: 4.904719
+14840.8s 869 Train Epoch: 101 [  230/  233] 	 Loss: 423.029449 	 MSE: 4.420233
+14859.5s 870 ====> Epoch: 101 	 Loss = 422.517804
+14859.7s 871 ====> Best Loss = 407.163808 @ Epoch 98
+14861.0s 872 Train Epoch: 102 [    0/  233] 	 Loss: 427.506042 	 MSE: 4.380210
+14885.8s 873 Train Epoch: 102 [   46/  233] 	 Loss: 403.547791 	 MSE: 4.891957
+14909.9s 874 Train Epoch: 102 [   92/  233] 	 Loss: 414.163544 	 MSE: 5.111693
+14934.0s 875 Train Epoch: 102 [  138/  233] 	 Loss: 409.058472 	 MSE: 4.744554
+14958.2s 876 Train Epoch: 102 [  184/  233] 	 Loss: 398.337006 	 MSE: 4.588140
+14982.5s 877 Train Epoch: 102 [  230/  233] 	 Loss: 394.833618 	 MSE: 4.114093
+15001.2s 878 ====> Epoch: 102 	 Loss = 399.452659
+15007.0s 879 ====> Best Loss = 399.452659 @ Epoch 102
+15008.4s 880 Train Epoch: 103 [    0/  233] 	 Loss: 423.844238 	 MSE: 5.445546
+15033.8s 881 Train Epoch: 103 [   46/  233] 	 Loss: 417.222839 	 MSE: 5.816040
+15058.2s 882 Train Epoch: 103 [   92/  233] 	 Loss: 356.891174 	 MSE: 3.158326
+15082.1s 883 Train Epoch: 103 [  138/  233] 	 Loss: 395.140991 	 MSE: 4.520267
+15106.3s 884 Train Epoch: 103 [  184/  233] 	 Loss: 413.950378 	 MSE: 3.968997
+15130.6s 885 Train Epoch: 103 [  230/  233] 	 Loss: 399.208344 	 MSE: 4.535443
+15149.1s 886 ====> Epoch: 103 	 Loss = 396.223804
+15154.9s 887 ====> Best Loss = 396.223804 @ Epoch 103
+15156.3s 888 Train Epoch: 104 [    0/  233] 	 Loss: 403.880096 	 MSE: 4.290184
+15181.1s 889 Train Epoch: 104 [   46/  233] 	 Loss: 405.796478 	 MSE: 4.729050
+15205.6s 890 Train Epoch: 104 [   92/  233] 	 Loss: 386.491577 	 MSE: 5.130718
+15229.6s 891 Train Epoch: 104 [  138/  233] 	 Loss: 386.732208 	 MSE: 3.805755
+15253.7s 892 Train Epoch: 104 [  184/  233] 	 Loss: 387.194458 	 MSE: 4.272635
+15278.0s 893 Train Epoch: 104 [  230/  233] 	 Loss: 397.549561 	 MSE: 5.079049
+15297.3s 894 ====> Epoch: 104 	 Loss = 408.123958
+15297.5s 895 ====> Best Loss = 396.223804 @ Epoch 103
+15298.8s 896 Train Epoch: 105 [    0/  233] 	 Loss: 407.661835 	 MSE: 4.733131
+15323.6s 897 Train Epoch: 105 [   46/  233] 	 Loss: 370.291534 	 MSE: 5.093347
+15347.7s 898 Train Epoch: 105 [   92/  233] 	 Loss: 425.644775 	 MSE: 5.026694
+15371.9s 899 Train Epoch: 105 [  138/  233] 	 Loss: 382.642303 	 MSE: 3.803280
+15396.0s 900 Train Epoch: 105 [  184/  233] 	 Loss: 412.460602 	 MSE: 4.217628
+15420.3s 901 Train Epoch: 105 [  230/  233] 	 Loss: 439.070068 	 MSE: 5.358703
+15439.0s 902 ====> Epoch: 105 	 Loss = 404.854487
+15439.2s 903 ====> Best Loss = 396.223804 @ Epoch 103
+15440.5s 904 Train Epoch: 106 [    0/  233] 	 Loss: 402.408478 	 MSE: 3.904948
+15465.4s 905 Train Epoch: 106 [   46/  233] 	 Loss: 408.809723 	 MSE: 5.046037
+15489.7s 906 Train Epoch: 106 [   92/  233] 	 Loss: 394.675659 	 MSE: 4.351149
+15513.6s 907 Train Epoch: 106 [  138/  233] 	 Loss: 373.194824 	 MSE: 4.114442
+15537.8s 908 Train Epoch: 106 [  184/  233] 	 Loss: 373.656738 	 MSE: 4.049304
+15562.6s 909 Train Epoch: 106 [  230/  233] 	 Loss: 361.706238 	 MSE: 3.693461
+15581.2s 910 ====> Epoch: 106 	 Loss = 390.933055
+15587.0s 911 ====> Best Loss = 390.933055 @ Epoch 106
+15588.4s 912 Train Epoch: 107 [    0/  233] 	 Loss: 378.969086 	 MSE: 4.176970
+15613.2s 913 Train Epoch: 107 [   46/  233] 	 Loss: 399.948425 	 MSE: 4.310113
+15637.7s 914 Train Epoch: 107 [   92/  233] 	 Loss: 403.291443 	 MSE: 5.138905
+15661.6s 915 Train Epoch: 107 [  138/  233] 	 Loss: 348.310822 	 MSE: 4.146416
+15685.6s 916 Train Epoch: 107 [  184/  233] 	 Loss: 398.843536 	 MSE: 4.755574
+15710.2s 917 Train Epoch: 107 [  230/  233] 	 Loss: 385.943878 	 MSE: 5.136445
+15728.9s 918 ====> Epoch: 107 	 Loss = 390.500326
+15734.6s 919 ====> Best Loss = 390.500326 @ Epoch 107
+15736.0s 920 Train Epoch: 108 [    0/  233] 	 Loss: 407.845734 	 MSE: 5.071221
+15760.8s 921 Train Epoch: 108 [   46/  233] 	 Loss: 388.873810 	 MSE: 4.507665
+15785.3s 922 Train Epoch: 108 [   92/  233] 	 Loss: 388.685608 	 MSE: 4.376347
+15809.2s 923 Train Epoch: 108 [  138/  233] 	 Loss: 403.472534 	 MSE: 4.769778
+15833.8s 924 Train Epoch: 108 [  184/  233] 	 Loss: 378.579742 	 MSE: 4.289455
+15858.1s 925 Train Epoch: 108 [  230/  233] 	 Loss: 352.301575 	 MSE: 3.393365
+15876.9s 926 ====> Epoch: 108 	 Loss = 367.589029
+15882.7s 927 ====> Best Loss = 367.589029 @ Epoch 108
+15884.0s 928 Train Epoch: 109 [    0/  233] 	 Loss: 368.716339 	 MSE: 4.550973
+15909.0s 929 Train Epoch: 109 [   46/  233] 	 Loss: 407.260956 	 MSE: 5.225197
+15933.2s 930 Train Epoch: 109 [   92/  233] 	 Loss: 356.673218 	 MSE: 3.508600
+15957.2s 931 Train Epoch: 109 [  138/  233] 	 Loss: 374.109833 	 MSE: 5.004900
+15981.4s 932 Train Epoch: 109 [  184/  233] 	 Loss: 386.711639 	 MSE: 5.171369
+16005.7s 933 Train Epoch: 109 [  230/  233] 	 Loss: 381.386780 	 MSE: 4.706936
+16024.5s 934 ====> Epoch: 109 	 Loss = 370.657591
+16024.7s 935 ====> Best Loss = 367.589029 @ Epoch 108
+16026.0s 936 Train Epoch: 110 [    0/  233] 	 Loss: 367.343109 	 MSE: 4.358822
+16050.9s 937 Train Epoch: 110 [   46/  233] 	 Loss: 366.415405 	 MSE: 3.737654
+16075.0s 938 Train Epoch: 110 [   92/  233] 	 Loss: 373.925751 	 MSE: 3.716958
+16099.5s 939 Train Epoch: 110 [  138/  233] 	 Loss: 391.175629 	 MSE: 4.516908
+16123.7s 940 Train Epoch: 110 [  184/  233] 	 Loss: 372.767303 	 MSE: 4.717500
+16148.0s 941 Train Epoch: 110 [  230/  233] 	 Loss: 353.241089 	 MSE: 4.493337
+16166.9s 942 ====> Epoch: 110 	 Loss = 355.088948
+16172.6s 943 ====> Best Loss = 355.088948 @ Epoch 110
+16174.0s 944 Train Epoch: 111 [    0/  233] 	 Loss: 366.876801 	 MSE: 4.936337
+16198.9s 945 Train Epoch: 111 [   46/  233] 	 Loss: 363.621155 	 MSE: 4.193418
+16223.4s 946 Train Epoch: 111 [   92/  233] 	 Loss: 355.736481 	 MSE: 4.765698
+16247.2s 947 Train Epoch: 111 [  138/  233] 	 Loss: 353.391327 	 MSE: 4.502707
+16271.3s 948 Train Epoch: 111 [  184/  233] 	 Loss: 368.227203 	 MSE: 4.191738
+16295.7s 949 Train Epoch: 111 [  230/  233] 	 Loss: 369.741577 	 MSE: 4.328354
+16314.4s 950 ====> Epoch: 111 	 Loss = 355.333940
+16314.6s 951 ====> Best Loss = 355.088948 @ Epoch 110
+16316.0s 952 Train Epoch: 112 [    0/  233] 	 Loss: 349.645050 	 MSE: 4.061605
+16340.7s 953 Train Epoch: 112 [   46/  233] 	 Loss: 369.304779 	 MSE: 5.284401
+16365.3s 954 Train Epoch: 112 [   92/  233] 	 Loss: 362.329346 	 MSE: 4.061542
+16389.3s 955 Train Epoch: 112 [  138/  233] 	 Loss: 378.483673 	 MSE: 4.142810
+16413.7s 956 Train Epoch: 112 [  184/  233] 	 Loss: 384.654602 	 MSE: 5.557611
+16437.8s 957 Train Epoch: 112 [  230/  233] 	 Loss: 357.654510 	 MSE: 3.517118
+16456.4s 958 ====> Epoch: 112 	 Loss = 363.111943
+16456.6s 959 ====> Best Loss = 355.088948 @ Epoch 110
+16458.0s 960 Train Epoch: 113 [    0/  233] 	 Loss: 367.122528 	 MSE: 4.383766
+16482.9s 961 Train Epoch: 113 [   46/  233] 	 Loss: 409.256195 	 MSE: 5.728534
+16507.1s 962 Train Epoch: 113 [   92/  233] 	 Loss: 350.261047 	 MSE: 3.803587
+16531.1s 963 Train Epoch: 113 [  138/  233] 	 Loss: 375.784546 	 MSE: 4.940492
+16555.2s 964 Train Epoch: 113 [  184/  233] 	 Loss: 376.309540 	 MSE: 5.063244
+16579.4s 965 Train Epoch: 113 [  230/  233] 	 Loss: 374.040680 	 MSE: 4.292806
+16598.2s 966 ====> Epoch: 113 	 Loss = 366.370390
+16598.4s 967 ====> Best Loss = 355.088948 @ Epoch 110
+16599.8s 968 Train Epoch: 114 [    0/  233] 	 Loss: 386.793518 	 MSE: 4.974558
+16624.7s 969 Train Epoch: 114 [   46/  233] 	 Loss: 360.316132 	 MSE: 4.602629
+16649.4s 970 Train Epoch: 114 [   92/  233] 	 Loss: 359.820129 	 MSE: 4.226254
+16673.4s 971 Train Epoch: 114 [  138/  233] 	 Loss: 356.491058 	 MSE: 3.896689
+16697.6s 972 Train Epoch: 114 [  184/  233] 	 Loss: 371.639038 	 MSE: 5.409190
+16721.8s 973 Train Epoch: 114 [  230/  233] 	 Loss: 344.042847 	 MSE: 4.134085
+16740.6s 974 ====> Epoch: 114 	 Loss = 350.749865
+16746.4s 975 ====> Best Loss = 350.749865 @ Epoch 114
+16747.8s 976 Train Epoch: 115 [    0/  233] 	 Loss: 347.425507 	 MSE: 3.952709
+16772.6s 977 Train Epoch: 115 [   46/  233] 	 Loss: 350.127808 	 MSE: 5.402881
+16797.0s 978 Train Epoch: 115 [   92/  233] 	 Loss: 333.940033 	 MSE: 4.097495
+16820.9s 979 Train Epoch: 115 [  138/  233] 	 Loss: 366.984894 	 MSE: 4.676961
+16845.1s 980 Train Epoch: 115 [  184/  233] 	 Loss: 346.697021 	 MSE: 3.699479
+16869.4s 981 Train Epoch: 115 [  230/  233] 	 Loss: 376.385254 	 MSE: 4.384320
+16888.2s 982 ====> Epoch: 115 	 Loss = 363.472200
+16888.5s 983 ====> Best Loss = 350.749865 @ Epoch 114
+16889.9s 984 Train Epoch: 116 [    0/  233] 	 Loss: 389.335541 	 MSE: 5.365299
+16915.2s 985 Train Epoch: 116 [   46/  233] 	 Loss: 342.550995 	 MSE: 4.092802
+16939.2s 986 Train Epoch: 116 [   92/  233] 	 Loss: 360.756927 	 MSE: 4.857897
+16963.3s 987 Train Epoch: 116 [  138/  233] 	 Loss: 365.186646 	 MSE: 4.477348
+16987.6s 988 Train Epoch: 116 [  184/  233] 	 Loss: 331.166595 	 MSE: 3.712225
+17011.9s 989 Train Epoch: 116 [  230/  233] 	 Loss: 346.590454 	 MSE: 4.477395
+17030.7s 990 ====> Epoch: 116 	 Loss = 355.477509
+17030.9s 991 ====> Best Loss = 350.749865 @ Epoch 114
+17032.3s 992 Train Epoch: 117 [    0/  233] 	 Loss: 366.168396 	 MSE: 4.813428
+17057.1s 993 Train Epoch: 117 [   46/  233] 	 Loss: 344.811829 	 MSE: 4.468768
+17081.2s 994 Train Epoch: 117 [   92/  233] 	 Loss: 388.353363 	 MSE: 5.435781
+17105.2s 995 Train Epoch: 117 [  138/  233] 	 Loss: 342.507477 	 MSE: 3.865742
+17129.3s 996 Train Epoch: 117 [  184/  233] 	 Loss: 345.591583 	 MSE: 4.034448
+17154.1s 997 Train Epoch: 117 [  230/  233] 	 Loss: 347.269073 	 MSE: 3.645647
+17173.0s 998 ====> Epoch: 117 	 Loss = 358.799714
+17173.2s 999 ====> Best Loss = 350.749865 @ Epoch 114
+17174.6s 1000 Train Epoch: 118 [    0/  233] 	 Loss: 345.652069 	 MSE: 4.145657
+17199.4s 1001 Train Epoch: 118 [   46/  233] 	 Loss: 308.905090 	 MSE: 3.952345
+17223.4s 1002 Train Epoch: 118 [   92/  233] 	 Loss: 356.822235 	 MSE: 4.804973
+17247.5s 1003 Train Epoch: 118 [  138/  233] 	 Loss: 356.694580 	 MSE: 4.664685
+17271.7s 1004 Train Epoch: 118 [  184/  233] 	 Loss: 350.349518 	 MSE: 4.392968
+17296.0s 1005 Train Epoch: 118 [  230/  233] 	 Loss: 355.539948 	 MSE: 4.230879
+17314.6s 1006 ====> Epoch: 118 	 Loss = 347.973994
+17320.3s 1007 ====> Best Loss = 347.973994 @ Epoch 118
+17321.8s 1008 Train Epoch: 119 [    0/  233] 	 Loss: 345.513855 	 MSE: 3.885854
+17346.6s 1009 Train Epoch: 119 [   46/  233] 	 Loss: 353.033569 	 MSE: 5.668237
+17371.2s 1010 Train Epoch: 119 [   92/  233] 	 Loss: 322.398651 	 MSE: 3.942476
+17395.0s 1011 Train Epoch: 119 [  138/  233] 	 Loss: 356.380219 	 MSE: 4.668130
+17419.0s 1012 Train Epoch: 119 [  184/  233] 	 Loss: 325.538025 	 MSE: 3.568413
+17443.8s 1013 Train Epoch: 119 [  230/  233] 	 Loss: 380.214539 	 MSE: 4.791245
+17462.7s 1014 ====> Epoch: 119 	 Loss = 381.312889
+17462.9s 1015 ====> Best Loss = 347.973994 @ Epoch 118
+17464.3s 1016 Train Epoch: 120 [    0/  233] 	 Loss: 376.246948 	 MSE: 3.984142
+17489.1s 1017 Train Epoch: 120 [   46/  233] 	 Loss: 366.191742 	 MSE: 4.536750
+17513.2s 1018 Train Epoch: 120 [   92/  233] 	 Loss: 371.020660 	 MSE: 4.444175
+17537.3s 1019 Train Epoch: 120 [  138/  233] 	 Loss: 357.408875 	 MSE: 4.706716
+17561.3s 1020 Train Epoch: 120 [  184/  233] 	 Loss: 331.811554 	 MSE: 3.995441
+17585.6s 1021 Train Epoch: 120 [  230/  233] 	 Loss: 374.888000 	 MSE: 5.901014
+17604.5s 1022 ====> Epoch: 120 	 Loss = 353.901585
+17604.7s 1023 ====> Best Loss = 347.973994 @ Epoch 118
+17606.1s 1024 Train Epoch: 121 [    0/  233] 	 Loss: 362.822449 	 MSE: 4.450494
+17630.8s 1025 Train Epoch: 121 [   46/  233] 	 Loss: 339.337585 	 MSE: 4.087350
+17654.8s 1026 Train Epoch: 121 [   92/  233] 	 Loss: 329.978210 	 MSE: 4.909940
+17678.9s 1027 Train Epoch: 121 [  138/  233] 	 Loss: 365.068268 	 MSE: 4.704224
+17703.5s 1028 Train Epoch: 121 [  184/  233] 	 Loss: 362.957306 	 MSE: 4.668711
+17727.8s 1029 Train Epoch: 121 [  230/  233] 	 Loss: 370.306244 	 MSE: 4.950769
+17746.8s 1030 ====> Epoch: 121 	 Loss = 383.445316
+17747.0s 1031 ====> Best Loss = 347.973994 @ Epoch 118
+17748.4s 1032 Train Epoch: 122 [    0/  233] 	 Loss: 375.430084 	 MSE: 4.475041
+17773.3s 1033 Train Epoch: 122 [   46/  233] 	 Loss: 347.947479 	 MSE: 4.915240
+17797.3s 1034 Train Epoch: 122 [   92/  233] 	 Loss: 324.278076 	 MSE: 4.649812
+17821.3s 1035 Train Epoch: 122 [  138/  233] 	 Loss: 341.346161 	 MSE: 3.927845
+17845.5s 1036 Train Epoch: 122 [  184/  233] 	 Loss: 354.321869 	 MSE: 4.068168
+17869.6s 1037 Train Epoch: 122 [  230/  233] 	 Loss: 326.570618 	 MSE: 5.534856
+17888.5s 1038 ====> Epoch: 122 	 Loss = 330.557687
+17894.3s 1039 ====> Best Loss = 330.557687 @ Epoch 122
+17895.8s 1040 Train Epoch: 123 [    0/  233] 	 Loss: 319.458344 	 MSE: 4.119292
+17920.8s 1041 Train Epoch: 123 [   46/  233] 	 Loss: 362.220245 	 MSE: 4.372946
+17945.3s 1042 Train Epoch: 123 [   92/  233] 	 Loss: 417.118896 	 MSE: 3.698613
+17969.1s 1043 Train Epoch: 123 [  138/  233] 	 Loss: 333.006317 	 MSE: 4.386086
+17993.7s 1044 Train Epoch: 123 [  184/  233] 	 Loss: 407.168518 	 MSE: 4.499670
+18018.1s 1045 Train Epoch: 123 [  230/  233] 	 Loss: 323.902008 	 MSE: 4.547993
+18037.0s 1046 ====> Epoch: 123 	 Loss = 309.458327
+18042.6s 1047 ====> Best Loss = 309.458327 @ Epoch 123
+18044.2s 1048 Train Epoch: 124 [    0/  233] 	 Loss: 312.809906 	 MSE: 4.604033
+18068.9s 1049 Train Epoch: 124 [   46/  233] 	 Loss: 346.228119 	 MSE: 4.593345
+18093.4s 1050 Train Epoch: 124 [   92/  233] 	 Loss: 340.821411 	 MSE: 4.838703
+18117.2s 1051 Train Epoch: 124 [  138/  233] 	 Loss: 325.080597 	 MSE: 4.191178
+18141.4s 1052 Train Epoch: 124 [  184/  233] 	 Loss: 359.821899 	 MSE: 4.167477
+18165.7s 1053 Train Epoch: 124 [  230/  233] 	 Loss: 331.998596 	 MSE: 4.196218
+18184.8s 1054 ====> Epoch: 124 	 Loss = 325.760782
+18185.0s 1055 ====> Best Loss = 309.458327 @ Epoch 123
+18186.4s 1056 Train Epoch: 125 [    0/  233] 	 Loss: 320.148895 	 MSE: 3.879843
+18210.8s 1057 Train Epoch: 125 [   46/  233] 	 Loss: 344.317902 	 MSE: 4.183084
+18234.8s 1058 Train Epoch: 125 [   92/  233] 	 Loss: 331.185791 	 MSE: 3.920402
+18259.3s 1059 Train Epoch: 125 [  138/  233] 	 Loss: 335.470428 	 MSE: 4.621444
+18283.2s 1060 Train Epoch: 125 [  184/  233] 	 Loss: 329.315491 	 MSE: 4.697513
+18307.3s 1061 Train Epoch: 125 [  230/  233] 	 Loss: 336.605988 	 MSE: 4.713527
+18326.2s 1062 ====> Epoch: 125 	 Loss = 337.851463
+18326.4s 1063 ====> Best Loss = 309.458327 @ Epoch 123
+18327.9s 1064 Train Epoch: 126 [    0/  233] 	 Loss: 352.940613 	 MSE: 5.021534
+18352.1s 1065 Train Epoch: 126 [   46/  233] 	 Loss: 346.257294 	 MSE: 4.693518
+18375.7s 1066 Train Epoch: 126 [   92/  233] 	 Loss: 299.479828 	 MSE: 4.282531
+18399.4s 1067 Train Epoch: 126 [  138/  233] 	 Loss: 338.067474 	 MSE: 4.359661
+18423.2s 1068 Train Epoch: 126 [  184/  233] 	 Loss: 330.388275 	 MSE: 4.680805
+18447.1s 1069 Train Epoch: 126 [  230/  233] 	 Loss: 320.525726 	 MSE: 4.629005
+18466.0s 1070 ====> Epoch: 126 	 Loss = 309.225817
+18471.6s 1071 ====> Best Loss = 309.225817 @ Epoch 126
+18473.1s 1072 Train Epoch: 127 [    0/  233] 	 Loss: 309.006195 	 MSE: 4.535932
+18496.1s 1073 Train Epoch: 127 [   46/  233] 	 Loss: 334.776581 	 MSE: 4.320996
+18519.7s 1074 Train Epoch: 127 [   92/  233] 	 Loss: 317.227386 	 MSE: 4.357571
+18543.1s 1075 Train Epoch: 127 [  138/  233] 	 Loss: 286.543640 	 MSE: 3.509523
+18566.5s 1076 Train Epoch: 127 [  184/  233] 	 Loss: 304.542389 	 MSE: 3.622843
+18590.1s 1077 Train Epoch: 127 [  230/  233] 	 Loss: 309.181488 	 MSE: 4.094937
+18609.0s 1078 ====> Epoch: 127 	 Loss = 302.697116
+18614.8s 1079 ====> Best Loss = 302.697116 @ Epoch 127
+18616.3s 1080 Train Epoch: 128 [    0/  233] 	 Loss: 317.285889 	 MSE: 4.972726
+18639.4s 1081 Train Epoch: 128 [   46/  233] 	 Loss: 316.423981 	 MSE: 4.281209
+18663.3s 1082 Train Epoch: 128 [   92/  233] 	 Loss: 288.178375 	 MSE: 5.634976
+18686.9s 1083 Train Epoch: 128 [  138/  233] 	 Loss: 333.583862 	 MSE: 4.377604
+18710.4s 1084 Train Epoch: 128 [  184/  233] 	 Loss: 337.006439 	 MSE: 6.813944
+18734.0s 1085 Train Epoch: 128 [  230/  233] 	 Loss: 309.469299 	 MSE: 4.550611
+18752.9s 1086 ====> Epoch: 128 	 Loss = 310.361360
+18753.1s 1087 ====> Best Loss = 302.697116 @ Epoch 127
+18754.7s 1088 Train Epoch: 129 [    0/  233] 	 Loss: 299.785278 	 MSE: 3.708006
+18778.0s 1089 Train Epoch: 129 [   46/  233] 	 Loss: 316.615417 	 MSE: 4.497529
+18801.8s 1090 Train Epoch: 129 [   92/  233] 	 Loss: 320.451660 	 MSE: 4.140560
+18825.3s 1091 Train Epoch: 129 [  138/  233] 	 Loss: 311.767670 	 MSE: 3.937490
+18848.7s 1092 Train Epoch: 129 [  184/  233] 	 Loss: 295.214600 	 MSE: 3.878468
+18872.3s 1093 Train Epoch: 129 [  230/  233] 	 Loss: 298.388336 	 MSE: 3.686016
+18891.0s 1094 ====> Epoch: 129 	 Loss = 319.456840
+18891.2s 1095 ====> Best Loss = 302.697116 @ Epoch 127
+18892.7s 1096 Train Epoch: 130 [    0/  233] 	 Loss: 344.918671 	 MSE: 5.075722
+18916.6s 1097 Train Epoch: 130 [   46/  233] 	 Loss: 348.478119 	 MSE: 4.689803
+18940.8s 1098 Train Epoch: 130 [   92/  233] 	 Loss: 314.286194 	 MSE: 4.688688
+18964.4s 1099 Train Epoch: 130 [  138/  233] 	 Loss: 314.752045 	 MSE: 4.329608
+18988.0s 1100 Train Epoch: 130 [  184/  233] 	 Loss: 325.313812 	 MSE: 4.662387
+19011.9s 1101 Train Epoch: 130 [  230/  233] 	 Loss: 305.065613 	 MSE: 4.466739
+19030.8s 1102 ====> Epoch: 130 	 Loss = 301.037898
+19036.5s 1103 ====> Best Loss = 301.037898 @ Epoch 130
+19038.1s 1104 Train Epoch: 131 [    0/  233] 	 Loss: 282.464935 	 MSE: 3.493625
+19061.5s 1105 Train Epoch: 131 [   46/  233] 	 Loss: 324.739899 	 MSE: 4.721892
+19084.7s 1106 Train Epoch: 131 [   92/  233] 	 Loss: 317.860046 	 MSE: 4.262131
+19108.2s 1107 Train Epoch: 131 [  138/  233] 	 Loss: 307.871826 	 MSE: 5.418108
+19131.7s 1108 Train Epoch: 131 [  184/  233] 	 Loss: 309.844604 	 MSE: 3.715869
+19155.4s 1109 Train Epoch: 131 [  230/  233] 	 Loss: 313.706207 	 MSE: 4.754167
+19174.3s 1110 ====> Epoch: 131 	 Loss = 306.153242
+19174.5s 1111 ====> Best Loss = 301.037898 @ Epoch 130
+19176.0s 1112 Train Epoch: 132 [    0/  233] 	 Loss: 302.218994 	 MSE: 4.712441
+19199.3s 1113 Train Epoch: 132 [   46/  233] 	 Loss: 314.472534 	 MSE: 4.722715
+19222.7s 1114 Train Epoch: 132 [   92/  233] 	 Loss: 292.187439 	 MSE: 4.002941
+19246.2s 1115 Train Epoch: 132 [  138/  233] 	 Loss: 313.688141 	 MSE: 4.470763
+19269.8s 1116 Train Epoch: 132 [  184/  233] 	 Loss: 293.777222 	 MSE: 4.787417
+19293.9s 1117 Train Epoch: 132 [  230/  233] 	 Loss: 327.817352 	 MSE: 4.720473
+19312.7s 1118 ====> Epoch: 132 	 Loss = 323.265086
+19312.9s 1119 ====> Best Loss = 301.037898 @ Epoch 130
+19314.5s 1120 Train Epoch: 133 [    0/  233] 	 Loss: 302.418030 	 MSE: 3.597957
+19337.8s 1121 Train Epoch: 133 [   46/  233] 	 Loss: 300.588165 	 MSE: 4.381975
+19361.1s 1122 Train Epoch: 133 [   92/  233] 	 Loss: 316.269928 	 MSE: 4.081023
+19384.7s 1123 Train Epoch: 133 [  138/  233] 	 Loss: 304.163635 	 MSE: 4.551057
+19408.1s 1124 Train Epoch: 133 [  184/  233] 	 Loss: 294.882874 	 MSE: 5.109281
+19431.6s 1125 Train Epoch: 133 [  230/  233] 	 Loss: 329.313080 	 MSE: 6.078591
+19450.5s 1126 ====> Epoch: 133 	 Loss = 311.024480
+19450.7s 1127 ====> Best Loss = 301.037898 @ Epoch 130
+19452.3s 1128 Train Epoch: 134 [    0/  233] 	 Loss: 309.863953 	 MSE: 4.694598
+19475.3s 1129 Train Epoch: 134 [   46/  233] 	 Loss: 286.796295 	 MSE: 3.762169
+19498.6s 1130 Train Epoch: 134 [   92/  233] 	 Loss: 310.360168 	 MSE: 4.364502
+19522.2s 1131 Train Epoch: 134 [  138/  233] 	 Loss: 333.069702 	 MSE: 4.105026
+19545.7s 1132 Train Epoch: 134 [  184/  233] 	 Loss: 284.720825 	 MSE: 4.646248
+19569.8s 1133 Train Epoch: 134 [  230/  233] 	 Loss: 329.829742 	 MSE: 4.383744
+19588.8s 1134 ====> Epoch: 134 	 Loss = 318.686503
+19589.0s 1135 ====> Best Loss = 301.037898 @ Epoch 130
+19590.6s 1136 Train Epoch: 135 [    0/  233] 	 Loss: 319.832581 	 MSE: 4.092579
+19613.8s 1137 Train Epoch: 135 [   46/  233] 	 Loss: 332.335724 	 MSE: 5.431212
+19637.0s 1138 Train Epoch: 135 [   92/  233] 	 Loss: 307.430145 	 MSE: 4.733367
+19660.5s 1139 Train Epoch: 135 [  138/  233] 	 Loss: 279.447601 	 MSE: 3.668482
+19683.9s 1140 Train Epoch: 135 [  184/  233] 	 Loss: 283.535980 	 MSE: 5.225360
+19707.4s 1141 Train Epoch: 135 [  230/  233] 	 Loss: 293.915009 	 MSE: 4.349702
+19726.5s 1142 ====> Epoch: 135 	 Loss = 285.133922
+19732.3s 1143 ====> Best Loss = 285.133922 @ Epoch 135
+19733.8s 1144 Train Epoch: 136 [    0/  233] 	 Loss: 279.172180 	 MSE: 4.382456
+19756.7s 1145 Train Epoch: 136 [   46/  233] 	 Loss: 298.902069 	 MSE: 5.363375
+19779.6s 1146 Train Epoch: 136 [   92/  233] 	 Loss: 298.193695 	 MSE: 4.623845
+19802.9s 1147 Train Epoch: 136 [  138/  233] 	 Loss: 281.069855 	 MSE: 3.992353
+19826.6s 1148 Train Epoch: 136 [  184/  233] 	 Loss: 296.323334 	 MSE: 5.449978
+19850.2s 1149 Train Epoch: 136 [  230/  233] 	 Loss: 292.128723 	 MSE: 4.153234
+19869.1s 1150 ====> Epoch: 136 	 Loss = 297.815947
+19869.3s 1151 ====> Best Loss = 285.133922 @ Epoch 135
+19870.8s 1152 Train Epoch: 137 [    0/  233] 	 Loss: 272.247711 	 MSE: 3.839706
+19895.1s 1153 Train Epoch: 137 [   46/  233] 	 Loss: 276.560822 	 MSE: 4.063922
+19919.7s 1154 Train Epoch: 137 [   92/  233] 	 Loss: 278.222931 	 MSE: 4.328362
+19943.6s 1155 Train Epoch: 137 [  138/  233] 	 Loss: 290.057495 	 MSE: 4.413406
+19967.6s 1156 Train Epoch: 137 [  184/  233] 	 Loss: 288.116089 	 MSE: 4.182671
+19991.9s 1157 Train Epoch: 137 [  230/  233] 	 Loss: 292.060913 	 MSE: 3.701972
+20011.0s 1158 ====> Epoch: 137 	 Loss = 292.140367
+20011.3s 1159 ====> Best Loss = 285.133922 @ Epoch 135
+20012.8s 1160 Train Epoch: 138 [    0/  233] 	 Loss: 305.344025 	 MSE: 4.332678
+20037.4s 1161 Train Epoch: 138 [   46/  233] 	 Loss: 280.015930 	 MSE: 4.421933
+20061.4s 1162 Train Epoch: 138 [   92/  233] 	 Loss: 296.187012 	 MSE: 5.154350
+20085.8s 1163 Train Epoch: 138 [  138/  233] 	 Loss: 287.752563 	 MSE: 4.862111
+20110.0s 1164 Train Epoch: 138 [  184/  233] 	 Loss: 290.359985 	 MSE: 4.045592
+20134.2s 1165 Train Epoch: 138 [  230/  233] 	 Loss: 264.306366 	 MSE: 4.112824
+20153.2s 1166 ====> Epoch: 138 	 Loss = 278.999080
+20158.9s 1167 ====> Best Loss = 278.999080 @ Epoch 138
+20160.4s 1168 Train Epoch: 139 [    0/  233] 	 Loss: 267.750000 	 MSE: 3.875380
+20185.3s 1169 Train Epoch: 139 [   46/  233] 	 Loss: 285.647675 	 MSE: 4.345112
+20209.8s 1170 Train Epoch: 139 [   92/  233] 	 Loss: 317.754852 	 MSE: 5.294392
+20233.5s 1171 Train Epoch: 139 [  138/  233] 	 Loss: 263.557526 	 MSE: 4.079325
+20257.5s 1172 Train Epoch: 139 [  184/  233] 	 Loss: 305.981873 	 MSE: 5.112731
+20281.8s 1173 Train Epoch: 139 [  230/  233] 	 Loss: 312.725433 	 MSE: 4.714997
+20300.9s 1174 ====> Epoch: 139 	 Loss = 313.383439
+20301.1s 1175 ====> Best Loss = 278.999080 @ Epoch 138
+20302.7s 1176 Train Epoch: 140 [    0/  233] 	 Loss: 334.818329 	 MSE: 4.487388
+20327.5s 1177 Train Epoch: 140 [   46/  233] 	 Loss: 272.542908 	 MSE: 3.899299
+20352.1s 1178 Train Epoch: 140 [   92/  233] 	 Loss: 326.957031 	 MSE: 4.426946
+20376.1s 1179 Train Epoch: 140 [  138/  233] 	 Loss: 288.457031 	 MSE: 4.974238
+20400.2s 1180 Train Epoch: 140 [  184/  233] 	 Loss: 292.234070 	 MSE: 4.517581
+20424.3s 1181 Train Epoch: 140 [  230/  233] 	 Loss: 276.817627 	 MSE: 4.039623
+20443.4s 1182 ====> Epoch: 140 	 Loss = 284.213684
+20443.6s 1183 ====> Best Loss = 278.999080 @ Epoch 138
+20445.2s 1184 Train Epoch: 141 [    0/  233] 	 Loss: 263.077179 	 MSE: 4.845249
+20469.9s 1185 Train Epoch: 141 [   46/  233] 	 Loss: 275.304840 	 MSE: 3.989031
+20494.0s 1186 Train Epoch: 141 [   92/  233] 	 Loss: 261.641785 	 MSE: 4.010870
+20517.8s 1187 Train Epoch: 141 [  138/  233] 	 Loss: 267.968933 	 MSE: 3.976745
+20542.0s 1188 Train Epoch: 141 [  184/  233] 	 Loss: 289.828217 	 MSE: 4.385270
+20566.2s 1189 Train Epoch: 141 [  230/  233] 	 Loss: 295.291321 	 MSE: 4.591303
+20585.3s 1190 ====> Epoch: 141 	 Loss = 282.479062
+20585.5s 1191 ====> Best Loss = 278.999080 @ Epoch 138
+20587.0s 1192 Train Epoch: 142 [    0/  233] 	 Loss: 292.702972 	 MSE: 4.547137
+20612.3s 1193 Train Epoch: 142 [   46/  233] 	 Loss: 270.592468 	 MSE: 4.747499
+20636.4s 1194 Train Epoch: 142 [   92/  233] 	 Loss: 297.901733 	 MSE: 4.250031
+20660.3s 1195 Train Epoch: 142 [  138/  233] 	 Loss: 271.262695 	 MSE: 3.978408
+20684.5s 1196 Train Epoch: 142 [  184/  233] 	 Loss: 263.674225 	 MSE: 4.041491
+20708.7s 1197 Train Epoch: 142 [  230/  233] 	 Loss: 285.709808 	 MSE: 4.203149
+20727.7s 1198 ====> Epoch: 142 	 Loss = 288.300548
+20727.9s 1199 ====> Best Loss = 278.999080 @ Epoch 138
+20729.5s 1200 Train Epoch: 143 [    0/  233] 	 Loss: 300.599670 	 MSE: 4.565551
+20754.3s 1201 Train Epoch: 143 [   46/  233] 	 Loss: 279.976898 	 MSE: 4.308230
+20778.5s 1202 Train Epoch: 143 [   92/  233] 	 Loss: 293.556549 	 MSE: 4.302783
+20802.5s 1203 Train Epoch: 143 [  138/  233] 	 Loss: 305.536133 	 MSE: 4.975762
+20826.6s 1204 Train Epoch: 143 [  184/  233] 	 Loss: 273.250061 	 MSE: 4.122372
+20850.8s 1205 Train Epoch: 143 [  230/  233] 	 Loss: 287.127228 	 MSE: 4.319745
+20869.9s 1206 ====> Epoch: 143 	 Loss = 288.987064
+20870.1s 1207 ====> Best Loss = 278.999080 @ Epoch 138
+20871.7s 1208 Train Epoch: 144 [    0/  233] 	 Loss: 287.220886 	 MSE: 4.349799
+20897.0s 1209 Train Epoch: 144 [   46/  233] 	 Loss: 279.635193 	 MSE: 4.311190
+20921.1s 1210 Train Epoch: 144 [   92/  233] 	 Loss: 276.345428 	 MSE: 4.489479
+20945.0s 1211 Train Epoch: 144 [  138/  233] 	 Loss: 285.213715 	 MSE: 4.240318
+20969.2s 1212 Train Epoch: 144 [  184/  233] 	 Loss: 260.172791 	 MSE: 4.011208
+20993.3s 1213 Train Epoch: 144 [  230/  233] 	 Loss: 301.655304 	 MSE: 5.370642
+21012.6s 1214 ====> Epoch: 144 	 Loss = 277.328847
+21018.3s 1215 ====> Best Loss = 277.328847 @ Epoch 144
+21019.9s 1216 Train Epoch: 145 [    0/  233] 	 Loss: 267.736389 	 MSE: 4.151233
+21044.7s 1217 Train Epoch: 145 [   46/  233] 	 Loss: 297.078094 	 MSE: 5.219282
+21069.1s 1218 Train Epoch: 145 [   92/  233] 	 Loss: 286.624237 	 MSE: 3.538234
+21092.8s 1219 Train Epoch: 145 [  138/  233] 	 Loss: 311.630310 	 MSE: 5.926240
+21116.6s 1220 Train Epoch: 145 [  184/  233] 	 Loss: 266.428375 	 MSE: 4.368348
+21141.6s 1221 Train Epoch: 145 [  230/  233] 	 Loss: 294.711792 	 MSE: 4.523981
+21160.7s 1222 ====> Epoch: 145 	 Loss = 282.134445
+21160.9s 1223 ====> Best Loss = 277.328847 @ Epoch 144
+21162.5s 1224 Train Epoch: 146 [    0/  233] 	 Loss: 255.844620 	 MSE: 3.445710
+21187.3s 1225 Train Epoch: 146 [   46/  233] 	 Loss: 276.664398 	 MSE: 3.986217
+21211.3s 1226 Train Epoch: 146 [   92/  233] 	 Loss: 254.172531 	 MSE: 3.048561
+21235.3s 1227 Train Epoch: 146 [  138/  233] 	 Loss: 293.812073 	 MSE: 4.146044
+21259.4s 1228 Train Epoch: 146 [  184/  233] 	 Loss: 269.368195 	 MSE: 3.613444
+21283.7s 1229 Train Epoch: 146 [  230/  233] 	 Loss: 282.001709 	 MSE: 4.444620
+21302.9s 1230 ====> Epoch: 146 	 Loss = 274.614049
+21308.6s 1231 ====> Best Loss = 274.614049 @ Epoch 146
+21310.3s 1232 Train Epoch: 147 [    0/  233] 	 Loss: 284.156708 	 MSE: 4.094380
+21335.1s 1233 Train Epoch: 147 [   46/  233] 	 Loss: 266.195618 	 MSE: 3.694435
+21359.5s 1234 Train Epoch: 147 [   92/  233] 	 Loss: 262.232544 	 MSE: 3.980041
+21383.3s 1235 Train Epoch: 147 [  138/  233] 	 Loss: 285.985107 	 MSE: 5.752969
+21407.9s 1236 Train Epoch: 147 [  184/  233] 	 Loss: 267.033752 	 MSE: 4.022528
+21432.2s 1237 Train Epoch: 147 [  230/  233] 	 Loss: 260.094055 	 MSE: 3.565906
+21451.6s 1238 ====> Epoch: 147 	 Loss = 280.123520
+21451.8s 1239 ====> Best Loss = 274.614049 @ Epoch 146
+21453.4s 1240 Train Epoch: 148 [    0/  233] 	 Loss: 274.280548 	 MSE: 4.397760
+21478.1s 1241 Train Epoch: 148 [   46/  233] 	 Loss: 252.684113 	 MSE: 4.191551
+21502.2s 1242 Train Epoch: 148 [   92/  233] 	 Loss: 327.664642 	 MSE: 4.337796
+21526.2s 1243 Train Epoch: 148 [  138/  233] 	 Loss: 308.626862 	 MSE: 5.225269
+21550.2s 1244 Train Epoch: 148 [  184/  233] 	 Loss: 253.544159 	 MSE: 4.085844
+21574.4s 1245 Train Epoch: 148 [  230/  233] 	 Loss: 274.866730 	 MSE: 4.548262
+21593.7s 1246 ====> Epoch: 148 	 Loss = 281.447124
+21593.9s 1247 ====> Best Loss = 274.614049 @ Epoch 146
+21595.5s 1248 Train Epoch: 149 [    0/  233] 	 Loss: 298.984161 	 MSE: 4.810115
+21620.3s 1249 Train Epoch: 149 [   46/  233] 	 Loss: 273.074219 	 MSE: 4.309169
+21644.3s 1250 Train Epoch: 149 [   92/  233] 	 Loss: 272.944733 	 MSE: 3.266027
+21668.3s 1251 Train Epoch: 149 [  138/  233] 	 Loss: 268.596466 	 MSE: 4.236119
+21693.0s 1252 Train Epoch: 149 [  184/  233] 	 Loss: 290.738678 	 MSE: 4.719701
+21717.2s 1253 Train Epoch: 149 [  230/  233] 	 Loss: 273.120758 	 MSE: 4.779974
+21736.5s 1254 ====> Epoch: 149 	 Loss = 275.207239
+21736.7s 1255 ====> Best Loss = 274.614049 @ Epoch 146
+21738.3s 1256 Train Epoch: 150 [    0/  233] 	 Loss: 283.690948 	 MSE: 4.765249
+21763.0s 1257 Train Epoch: 150 [   46/  233] 	 Loss: 289.401703 	 MSE: 4.476705
+21787.1s 1258 Train Epoch: 150 [   92/  233] 	 Loss: 278.676361 	 MSE: 4.593270
+21811.0s 1259 Train Epoch: 150 [  138/  233] 	 Loss: 291.331787 	 MSE: 4.361822
+21835.2s 1260 Train Epoch: 150 [  184/  233] 	 Loss: 280.505005 	 MSE: 4.648303
+21859.4s 1261 Train Epoch: 150 [  230/  233] 	 Loss: 277.603821 	 MSE: 4.059989
+21878.8s 1262 ====> Epoch: 150 	 Loss = 279.117862
+21879.0s 1263 ====> Best Loss = 274.614049 @ Epoch 146
+21880.6s 1264 Train Epoch: 151 [    0/  233] 	 Loss: 280.914551 	 MSE: 4.310927
+21905.4s 1265 Train Epoch: 151 [   46/  233] 	 Loss: 261.723663 	 MSE: 3.552269
+21929.5s 1266 Train Epoch: 151 [   92/  233] 	 Loss: 247.010193 	 MSE: 3.676266
+21954.0s 1267 Train Epoch: 151 [  138/  233] 	 Loss: 275.201111 	 MSE: 4.626235
+21978.1s 1268 Train Epoch: 151 [  184/  233] 	 Loss: 279.658478 	 MSE: 4.713396
+22002.3s 1269 Train Epoch: 151 [  230/  233] 	 Loss: 243.393082 	 MSE: 3.566728
+22021.6s 1270 ====> Epoch: 151 	 Loss = 273.719807
+22027.3s 1271 ====> Best Loss = 273.719807 @ Epoch 151
+22029.0s 1272 Train Epoch: 152 [    0/  233] 	 Loss: 261.875641 	 MSE: 4.343157
+22053.8s 1273 Train Epoch: 152 [   46/  233] 	 Loss: 291.370422 	 MSE: 5.193290
+22078.1s 1274 Train Epoch: 152 [   92/  233] 	 Loss: 266.813263 	 MSE: 3.736583
+22101.9s 1275 Train Epoch: 152 [  138/  233] 	 Loss: 265.233093 	 MSE: 5.532408
+22125.7s 1276 Train Epoch: 152 [  184/  233] 	 Loss: 310.636475 	 MSE: 5.286159
+22150.1s 1277 Train Epoch: 152 [  230/  233] 	 Loss: 277.190735 	 MSE: 4.640993
+22169.5s 1278 ====> Epoch: 152 	 Loss = 283.888985
+22169.7s 1279 ====> Best Loss = 273.719807 @ Epoch 151
+22171.4s 1280 Train Epoch: 153 [    0/  233] 	 Loss: 282.972687 	 MSE: 4.621783
+22196.0s 1281 Train Epoch: 153 [   46/  233] 	 Loss: 266.526184 	 MSE: 4.284019
+22220.6s 1282 Train Epoch: 153 [   92/  233] 	 Loss: 276.834442 	 MSE: 4.965289
+22244.5s 1283 Train Epoch: 153 [  138/  233] 	 Loss: 265.945801 	 MSE: 4.462780
+22268.7s 1284 Train Epoch: 153 [  184/  233] 	 Loss: 270.529663 	 MSE: 3.904799
+22292.8s 1285 Train Epoch: 153 [  230/  233] 	 Loss: 288.792114 	 MSE: 4.385071
+22312.2s 1286 ====> Epoch: 153 	 Loss = 287.634920
+22312.4s 1287 ====> Best Loss = 273.719807 @ Epoch 151
+22314.0s 1288 Train Epoch: 154 [    0/  233] 	 Loss: 280.066254 	 MSE: 4.056890
+22338.7s 1289 Train Epoch: 154 [   46/  233] 	 Loss: 283.912018 	 MSE: 4.289050
+22362.8s 1290 Train Epoch: 154 [   92/  233] 	 Loss: 262.326294 	 MSE: 3.719974
+22386.8s 1291 Train Epoch: 154 [  138/  233] 	 Loss: 272.586273 	 MSE: 3.445094
+22410.9s 1292 Train Epoch: 154 [  184/  233] 	 Loss: 265.604156 	 MSE: 4.141762
+22435.1s 1293 Train Epoch: 154 [  230/  233] 	 Loss: 282.916718 	 MSE: 4.706588
+22454.4s 1294 ====> Epoch: 154 	 Loss = 285.218805
+22454.7s 1295 ====> Best Loss = 273.719807 @ Epoch 151
+22456.4s 1296 Train Epoch: 155 [    0/  233] 	 Loss: 301.268951 	 MSE: 4.786883
+22481.7s 1297 Train Epoch: 155 [   46/  233] 	 Loss: 269.308502 	 MSE: 4.343849
+22505.7s 1298 Train Epoch: 155 [   92/  233] 	 Loss: 247.902115 	 MSE: 3.722640
+22529.6s 1299 Train Epoch: 155 [  138/  233] 	 Loss: 276.868561 	 MSE: 4.191295
+22553.8s 1300 Train Epoch: 155 [  184/  233] 	 Loss: 242.909134 	 MSE: 3.280627
+22578.0s 1301 Train Epoch: 155 [  230/  233] 	 Loss: 269.523163 	 MSE: 3.762472
+22597.2s 1302 ====> Epoch: 155 	 Loss = 269.221753
+22603.0s 1303 ====> Best Loss = 269.221753 @ Epoch 155
+22604.8s 1304 Train Epoch: 156 [    0/  233] 	 Loss: 275.043610 	 MSE: 4.274431
+22629.6s 1305 Train Epoch: 156 [   46/  233] 	 Loss: 262.377319 	 MSE: 3.853654
+22654.0s 1306 Train Epoch: 156 [   92/  233] 	 Loss: 284.527222 	 MSE: 4.655863
+22677.7s 1307 Train Epoch: 156 [  138/  233] 	 Loss: 280.972717 	 MSE: 4.466113
+22701.7s 1308 Train Epoch: 156 [  184/  233] 	 Loss: 269.905731 	 MSE: 4.279212
+22725.9s 1309 Train Epoch: 156 [  230/  233] 	 Loss: 273.664764 	 MSE: 4.562667
+22745.7s 1310 ====> Epoch: 156 	 Loss = 276.197083
+22745.9s 1311 ====> Best Loss = 269.221753 @ Epoch 155
+22747.6s 1312 Train Epoch: 157 [    0/  233] 	 Loss: 262.795319 	 MSE: 4.000872
+22772.3s 1313 Train Epoch: 157 [   46/  233] 	 Loss: 279.521057 	 MSE: 4.135915
+22796.3s 1314 Train Epoch: 157 [   92/  233] 	 Loss: 253.844711 	 MSE: 3.874609
+22820.3s 1315 Train Epoch: 157 [  138/  233] 	 Loss: 279.948364 	 MSE: 4.461542
+22844.2s 1316 Train Epoch: 157 [  184/  233] 	 Loss: 301.349182 	 MSE: 5.000802
+22868.4s 1317 Train Epoch: 157 [  230/  233] 	 Loss: 277.510742 	 MSE: 4.236953
+22887.7s 1318 ====> Epoch: 157 	 Loss = 283.329559
+22888.0s 1319 ====> Best Loss = 269.221753 @ Epoch 155
+22889.7s 1320 Train Epoch: 158 [    0/  233] 	 Loss: 280.043182 	 MSE: 4.250902
+22914.5s 1321 Train Epoch: 158 [   46/  233] 	 Loss: 295.299957 	 MSE: 4.914408
+22938.4s 1322 Train Epoch: 158 [   92/  233] 	 Loss: 260.142334 	 MSE: 3.819053
+22962.2s 1323 Train Epoch: 158 [  138/  233] 	 Loss: 239.155884 	 MSE: 3.600429
+22986.3s 1324 Train Epoch: 158 [  184/  233] 	 Loss: 253.574356 	 MSE: 4.228806
+23011.1s 1325 Train Epoch: 158 [  230/  233] 	 Loss: 296.555237 	 MSE: 4.674168
+23030.5s 1326 ====> Epoch: 158 	 Loss = 297.793778
+23030.8s 1327 ====> Best Loss = 269.221753 @ Epoch 155
+23032.5s 1328 Train Epoch: 159 [    0/  233] 	 Loss: 282.283356 	 MSE: 3.837488
+23057.2s 1329 Train Epoch: 159 [   46/  233] 	 Loss: 249.762741 	 MSE: 4.130646
+23081.1s 1330 Train Epoch: 159 [   92/  233] 	 Loss: 266.594543 	 MSE: 4.628009
+23105.1s 1331 Train Epoch: 159 [  138/  233] 	 Loss: 257.954193 	 MSE: 3.939074
+23129.1s 1332 Train Epoch: 159 [  184/  233] 	 Loss: 309.720673 	 MSE: 4.585061
+23153.4s 1333 Train Epoch: 159 [  230/  233] 	 Loss: 262.254608 	 MSE: 4.107537
+23173.0s 1334 ====> Epoch: 159 	 Loss = 278.149522
+23173.2s 1335 ====> Best Loss = 269.221753 @ Epoch 155
+23174.9s 1336 Train Epoch: 160 [    0/  233] 	 Loss: 249.416092 	 MSE: 3.420015
+23199.6s 1337 Train Epoch: 160 [   46/  233] 	 Loss: 277.699005 	 MSE: 5.086889
+23223.6s 1338 Train Epoch: 160 [   92/  233] 	 Loss: 261.001678 	 MSE: 4.657782
+23247.6s 1339 Train Epoch: 160 [  138/  233] 	 Loss: 284.962585 	 MSE: 4.156215
+23272.3s 1340 Train Epoch: 160 [  184/  233] 	 Loss: 258.106049 	 MSE: 4.307037
+23296.6s 1341 Train Epoch: 160 [  230/  233] 	 Loss: 265.294220 	 MSE: 4.111796
+23316.0s 1342 ====> Epoch: 160 	 Loss = 270.851602
+23316.3s 1343 ====> Best Loss = 269.221753 @ Epoch 155
+23318.0s 1344 Train Epoch: 161 [    0/  233] 	 Loss: 267.055359 	 MSE: 4.433545
+23342.9s 1345 Train Epoch: 161 [   46/  233] 	 Loss: 256.394043 	 MSE: 4.484454
+23367.0s 1346 Train Epoch: 161 [   92/  233] 	 Loss: 244.212677 	 MSE: 4.354218
+23390.8s 1347 Train Epoch: 161 [  138/  233] 	 Loss: 255.509079 	 MSE: 4.645123
+23415.0s 1348 Train Epoch: 161 [  184/  233] 	 Loss: 263.609619 	 MSE: 4.231259
+23439.2s 1349 Train Epoch: 161 [  230/  233] 	 Loss: 274.136261 	 MSE: 4.211221
+23458.7s 1350 ====> Epoch: 161 	 Loss = 269.999700
+23458.9s 1351 ====> Best Loss = 269.221753 @ Epoch 155
+23460.6s 1352 Train Epoch: 162 [    0/  233] 	 Loss: 267.559204 	 MSE: 4.296864
+23485.4s 1353 Train Epoch: 162 [   46/  233] 	 Loss: 284.336273 	 MSE: 4.989346
+23509.6s 1354 Train Epoch: 162 [   92/  233] 	 Loss: 242.820480 	 MSE: 4.304219
+23534.1s 1355 Train Epoch: 162 [  138/  233] 	 Loss: 293.606750 	 MSE: 4.742724
+23558.3s 1356 Train Epoch: 162 [  184/  233] 	 Loss: 270.081940 	 MSE: 4.615009
+23582.5s 1357 Train Epoch: 162 [  230/  233] 	 Loss: 241.873474 	 MSE: 4.096276
+23602.0s 1358 ====> Epoch: 162 	 Loss = 266.494329
+23607.8s 1359 ====> Best Loss = 266.494329 @ Epoch 162
+23609.6s 1360 Train Epoch: 163 [    0/  233] 	 Loss: 276.062195 	 MSE: 5.141704
+23634.4s 1361 Train Epoch: 163 [   46/  233] 	 Loss: 253.996262 	 MSE: 3.260528
+23659.0s 1362 Train Epoch: 163 [   92/  233] 	 Loss: 276.524597 	 MSE: 4.327582
+23682.7s 1363 Train Epoch: 163 [  138/  233] 	 Loss: 285.625366 	 MSE: 4.920602
+23706.7s 1364 Train Epoch: 163 [  184/  233] 	 Loss: 249.743530 	 MSE: 3.666597
+23731.1s 1365 Train Epoch: 163 [  230/  233] 	 Loss: 264.994720 	 MSE: 4.530005
+23750.6s 1366 ====> Epoch: 163 	 Loss = 282.148517
+23750.8s 1367 ====> Best Loss = 266.494329 @ Epoch 162
+23752.6s 1368 Train Epoch: 164 [    0/  233] 	 Loss: 248.815292 	 MSE: 3.510729
+23777.3s 1369 Train Epoch: 164 [   46/  233] 	 Loss: 268.646454 	 MSE: 4.831786
+23799.9s 1370 Trained epochs: 163
+23805.2s 1371 /usr/local/lib/python3.13/dist-packages/torch/functional.py:505: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at /pytorch/aten/src/ATen/native/TensorShape.cpp:4381.)
+23805.2s 1372 return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+23811.0s 1373 Done batches 1. Over 1 seeds, 	 FG-ARI MEAN = 56.895 	 STD = 0.000 .
+23811.1s 1374 Done batches 2. Over 1 seeds, 	 FG-ARI MEAN = 65.428 	 STD = 0.000 .
+23811.1s 1375 Done batches 3. Over 1 seeds, 	 FG-ARI MEAN = 62.839 	 STD = 0.000 .
+23811.2s 1376 Done batches 4. Over 1 seeds, 	 FG-ARI MEAN = 62.725 	 STD = 0.000 .
+23811.2s 1377 Done batches 5. Over 1 seeds, 	 FG-ARI MEAN = 61.841 	 STD = 0.000 .
+23811.3s 1378 Done batches 6. Over 1 seeds, 	 FG-ARI MEAN = 61.449 	 STD = 0.000 .
+23811.4s 1379 Done batches 7. Over 1 seeds, 	 FG-ARI MEAN = 59.354 	 STD = 0.000 .
+23811.6s 1380 Done batches 8. Over 1 seeds, 	 FG-ARI MEAN = 59.319 	 STD = 0.000 .
+23811.7s 1381 Done batches 9. Over 1 seeds, 	 FG-ARI MEAN = 58.571 	 STD = 0.000 .
+23811.9s 1382 Done batches 10. Over 1 seeds, 	 FG-ARI MEAN = 57.421 	 STD = 0.000 .
+23812.0s 1383 Done batches 11. Over 1 seeds, 	 FG-ARI MEAN = 57.196 	 STD = 0.000 .
+23812.1s 1384 Done batches 12. Over 1 seeds, 	 FG-ARI MEAN = 57.147 	 STD = 0.000 .
+23812.2s 1385 Done batches 13. Over 1 seeds, 	 FG-ARI MEAN = 57.898 	 STD = 0.000 .
+23812.5s 1386 Done batches 14. Over 1 seeds, 	 FG-ARI MEAN = 56.148 	 STD = 0.000 .
+23812.5s 1387 Done batches 15. Over 1 seeds, 	 FG-ARI MEAN = 56.310 	 STD = 0.000 .
+23812.7s 1388 Done batches 16. Over 1 seeds, 	 FG-ARI MEAN = 56.122 	 STD = 0.000 .
+23812.8s 1389 Done batches 17. Over 1 seeds, 	 FG-ARI MEAN = 56.947 	 STD = 0.000 .
+23813.0s 1390 Done batches 18. Over 1 seeds, 	 FG-ARI MEAN = 58.021 	 STD = 0.000 .
+23813.1s 1391 Done batches 19. Over 1 seeds, 	 FG-ARI MEAN = 57.517 	 STD = 0.000 .
+23813.3s 1392 Done batches 20. Over 1 seeds, 	 FG-ARI MEAN = 57.924 	 STD = 0.000 .
+23813.3s 1393 Done batches 21. Over 1 seeds, 	 FG-ARI MEAN = 58.126 	 STD = 0.000 .
+23813.5s 1394 Done batches 22. Over 1 seeds, 	 FG-ARI MEAN = 57.493 	 STD = 0.000 .
+23813.6s 1395 Done batches 23. Over 1 seeds, 	 FG-ARI MEAN = 57.087 	 STD = 0.000 .
+23813.8s 1396 Done batches 24. Over 1 seeds, 	 FG-ARI MEAN = 56.671 	 STD = 0.000 .
+23813.9s 1397 Done batches 25. Over 1 seeds, 	 FG-ARI MEAN = 56.617 	 STD = 0.000 .
+23814.1s 1398 Done batches 26. Over 1 seeds, 	 FG-ARI MEAN = 56.774 	 STD = 0.000 .
+23814.2s 1399 Done batches 27. Over 1 seeds, 	 FG-ARI MEAN = 56.867 	 STD = 0.000 .
+23814.3s 1400 Done batches 28. Over 1 seeds, 	 FG-ARI MEAN = 57.393 	 STD = 0.000 .
+23814.5s 1401 Done batches 29. Over 1 seeds, 	 FG-ARI MEAN = 57.547 	 STD = 0.000 .
+23814.7s 1402 Done batches 30. Over 1 seeds, 	 FG-ARI MEAN = 58.029 	 STD = 0.000 .
+23814.8s 1403 Done batches 31. Over 1 seeds, 	 FG-ARI MEAN = 57.207 	 STD = 0.000 .
+23814.9s 1404 Done batches 32. Over 1 seeds, 	 FG-ARI MEAN = 57.129 	 STD = 0.000 .
+23815.0s 1405 Done batches 33. Over 1 seeds, 	 FG-ARI MEAN = 56.642 	 STD = 0.000 .
+23815.2s 1406 Done batches 34. Over 1 seeds, 	 FG-ARI MEAN = 56.701 	 STD = 0.000 .
+23815.3s 1407 Done batches 35. Over 1 seeds, 	 FG-ARI MEAN = 56.865 	 STD = 0.000 .
+23815.5s 1408 Done batches 36. Over 1 seeds, 	 FG-ARI MEAN = 56.849 	 STD = 0.000 .
+23815.5s 1409 Done batches 37. Over 1 seeds, 	 FG-ARI MEAN = 56.817 	 STD = 0.000 .
+23815.7s 1410 Done batches 38. Over 1 seeds, 	 FG-ARI MEAN = 57.054 	 STD = 0.000 .
+23815.8s 1411 Done batches 39. Over 1 seeds, 	 FG-ARI MEAN = 56.999 	 STD = 0.000 .
+23816.0s 1412 Done batches 40. Over 1 seeds, 	 FG-ARI MEAN = 57.011 	 STD = 0.000 .
+23816.1s 1413 Done batches 41. Over 1 seeds, 	 FG-ARI MEAN = 57.175 	 STD = 0.000 .
+23816.3s 1414 Done batches 42. Over 1 seeds, 	 FG-ARI MEAN = 57.437 	 STD = 0.000 .
+23816.4s 1415 Done batches 43. Over 1 seeds, 	 FG-ARI MEAN = 57.364 	 STD = 0.000 .
+23816.6s 1416 Done batches 44. Over 1 seeds, 	 FG-ARI MEAN = 57.456 	 STD = 0.000 .
+23816.6s 1417 Done batches 45. Over 1 seeds, 	 FG-ARI MEAN = 57.471 	 STD = 0.000 .
+23816.9s 1418 Done batches 46. Over 1 seeds, 	 FG-ARI MEAN = 57.556 	 STD = 0.000 .
+23816.9s 1419 Done batches 47. Over 1 seeds, 	 FG-ARI MEAN = 57.522 	 STD = 0.000 .
+23817.1s 1420 Done batches 48. Over 1 seeds, 	 FG-ARI MEAN = 57.682 	 STD = 0.000 .
+23817.2s 1421 Done batches 49. Over 1 seeds, 	 FG-ARI MEAN = 57.553 	 STD = 0.000 .
+23817.4s 1422 Done batches 50. Over 1 seeds, 	 FG-ARI MEAN = 57.707 	 STD = 0.000 .
+23817.5s 1423 Done batches 51. Over 1 seeds, 	 FG-ARI MEAN = 57.859 	 STD = 0.000 .
+23817.7s 1424 Done batches 52. Over 1 seeds, 	 FG-ARI MEAN = 57.668 	 STD = 0.000 .
+23817.7s 1425 Done batches 53. Over 1 seeds, 	 FG-ARI MEAN = 57.622 	 STD = 0.000 .
+23817.9s 1426 Done batches 54. Over 1 seeds, 	 FG-ARI MEAN = 57.810 	 STD = 0.000 .
+23818.0s 1427 Done batches 55. Over 1 seeds, 	 FG-ARI MEAN = 57.669 	 STD = 0.000 .
+23818.2s 1428 Done batches 56. Over 1 seeds, 	 FG-ARI MEAN = 57.613 	 STD = 0.000 .
+23818.2s 1429 Done batches 57. Over 1 seeds, 	 FG-ARI MEAN = 57.369 	 STD = 0.000 .
+23818.4s 1430 Done batches 58. Over 1 seeds, 	 FG-ARI MEAN = 57.387 	 STD = 0.000 .
+23818.5s 1431 Done batches 59. Over 1 seeds, 	 FG-ARI MEAN = 57.511 	 STD = 0.000 .
+23818.8s 1432 Done batches 60. Over 1 seeds, 	 FG-ARI MEAN = 57.504 	 STD = 0.000 .
+23818.8s 1433 Done batches 61. Over 1 seeds, 	 FG-ARI MEAN = 57.344 	 STD = 0.000 .
+23819.0s 1434 Done batches 62. Over 1 seeds, 	 FG-ARI MEAN = 57.251 	 STD = 0.000 .
+23819.1s 1435 Done batches 63. Over 1 seeds, 	 FG-ARI MEAN = 57.123 	 STD = 0.000 .
+23819.3s 1436 Done batches 64. Over 1 seeds, 	 FG-ARI MEAN = 57.039 	 STD = 0.000 .
+23819.4s 1437 Done batches 65. Over 1 seeds, 	 FG-ARI MEAN = 57.041 	 STD = 0.000 .
+23819.6s 1438 Done batches 66. Over 1 seeds, 	 FG-ARI MEAN = 56.886 	 STD = 0.000 .
+23819.6s 1439 Done batches 67. Over 1 seeds, 	 FG-ARI MEAN = 56.572 	 STD = 0.000 .
+23819.8s 1440 Done batches 68. Over 1 seeds, 	 FG-ARI MEAN = 56.577 	 STD = 0.000 .
+23819.9s 1441 Done batches 69. Over 1 seeds, 	 FG-ARI MEAN = 56.717 	 STD = 0.000 .
+23820.1s 1442 Done batches 70. Over 1 seeds, 	 FG-ARI MEAN = 56.770 	 STD = 0.000 .
+23820.1s 1443 Done batches 71. Over 1 seeds, 	 FG-ARI MEAN = 56.681 	 STD = 0.000 .
+23820.3s 1444 Done batches 72. Over 1 seeds, 	 FG-ARI MEAN = 56.627 	 STD = 0.000 .
+23820.4s 1445 Done batches 73. Over 1 seeds, 	 FG-ARI MEAN = 56.528 	 STD = 0.000 .
+23820.6s 1446 Done batches 74. Over 1 seeds, 	 FG-ARI MEAN = 56.600 	 STD = 0.000 .
+23820.7s 1447 Done batches 75. Over 1 seeds, 	 FG-ARI MEAN = 56.658 	 STD = 0.000 .
+23820.9s 1448 Done batches 76. Over 1 seeds, 	 FG-ARI MEAN = 56.704 	 STD = 0.000 .
+23820.9s 1449 Done batches 77. Over 1 seeds, 	 FG-ARI MEAN = 56.603 	 STD = 0.000 .
+23821.2s 1450 Done batches 78. Over 1 seeds, 	 FG-ARI MEAN = 56.491 	 STD = 0.000 .
+23821.3s 1451 Done batches 79. Over 1 seeds, 	 FG-ARI MEAN = 56.498 	 STD = 0.000 .
+23821.5s 1452 Done batches 80. Over 1 seeds, 	 FG-ARI MEAN = 56.316 	 STD = 0.000 .
+23821.6s 1453 Done batches 81. Over 1 seeds, 	 FG-ARI MEAN = 56.221 	 STD = 0.000 .
+23821.7s 1454 Done batches 82. Over 1 seeds, 	 FG-ARI MEAN = 56.083 	 STD = 0.000 .
+23821.8s 1455 Done batches 83. Over 1 seeds, 	 FG-ARI MEAN = 56.180 	 STD = 0.000 .
+23822.0s 1456 Done batches 84. Over 1 seeds, 	 FG-ARI MEAN = 56.095 	 STD = 0.000 .
+23822.1s 1457 Done batches 85. Over 1 seeds, 	 FG-ARI MEAN = 56.162 	 STD = 0.000 .
+23822.2s 1458 Done batches 86. Over 1 seeds, 	 FG-ARI MEAN = 56.101 	 STD = 0.000 .
+23822.3s 1459 Done batches 87. Over 1 seeds, 	 FG-ARI MEAN = 56.069 	 STD = 0.000 .
+23822.5s 1460 Done batches 88. Over 1 seeds, 	 FG-ARI MEAN = 56.107 	 STD = 0.000 .
+23822.6s 1461 Done batches 89. Over 1 seeds, 	 FG-ARI MEAN = 56.075 	 STD = 0.000 .
+23822.8s 1462 Done batches 90. Over 1 seeds, 	 FG-ARI MEAN = 55.937 	 STD = 0.000 .
+23822.8s 1463 Done batches 91. Over 1 seeds, 	 FG-ARI MEAN = 55.893 	 STD = 0.000 .
+23823.1s 1464 Done batches 92. Over 1 seeds, 	 FG-ARI MEAN = 55.843 	 STD = 0.000 .
+23823.1s 1465 Done batches 93. Over 1 seeds, 	 FG-ARI MEAN = 55.748 	 STD = 0.000 .
+23823.3s 1466 Done batches 94. Over 1 seeds, 	 FG-ARI MEAN = 55.617 	 STD = 0.000 .
+23823.4s 1467 Done batches 95. Over 1 seeds, 	 FG-ARI MEAN = 55.657 	 STD = 0.000 .
+23823.6s 1468 Done batches 96. Over 1 seeds, 	 FG-ARI MEAN = 55.521 	 STD = 0.000 .
+23823.6s 1469 Done batches 97. Over 1 seeds, 	 FG-ARI MEAN = 55.414 	 STD = 0.000 .
+23823.8s 1470 Done batches 98. Over 1 seeds, 	 FG-ARI MEAN = 55.694 	 STD = 0.000 .
+23823.9s 1471 Done batches 99. Over 1 seeds, 	 FG-ARI MEAN = 55.609 	 STD = 0.000 .
+23824.0s 1472 Done batches 100. Over 1 seeds, 	 FG-ARI MEAN = 55.641 	 STD = 0.000 .
+23832.6s 1473 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+23832.6s 1474 cells[i][c] = re.sub('\\\\\|', '|', cell)
+23832.9s 1475 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+23832.9s 1476 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+23833.7s 1477 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+23833.9s 1478 [NbConvertApp] Writing 115404 bytes to __notebook__.ipynb
+23836.4s 1479 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+23837.2s 1480 [NbConvertApp] Writing 370948 bytes to __results__.html
