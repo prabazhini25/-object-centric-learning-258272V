@@ -1,0 +1,33 @@
+{
+ "trained_epochs": 162,
+ "num_slots": 9,
+ "test_videos": 18,
+ "clips": 201,
+ "gt_masks": 2838,
+ "fg_ari": 5.680454425156535,
+ "mbo": 13.438748917301952,
+ "fg_ari_clips_with_2plus_objects": 6.919826299736142,
+ "n_clips_with_2plus_objects": 165,
+ "baseline_one_slot_fg_ari": 17.91044776119403,
+ "baseline_one_slot_mbo": 4.77196852702167,
+ "per_video_fg_ari": {
+  "bmx-trees": 7.352750513763755,
+  "camel": 0.0,
+  "crossing": 13.48763860026334,
+  "dance-jump": 0.0,
+  "dancing": 1.338608777662387,
+  "dog": 0.0,
+  "drone": 6.397371999083358,
+  "gold-fish": 8.002723137848053,
+  "hike": 3.704077442050066,
+  "mbike-trick": 9.280407621300895,
+  "motocross-bumps": 7.531718313764658,
+  "motocross-jump": 3.4019156050084383,
+  "scooter-black": -0.4150495397316707,
+  "scooter-gray": 3.1626349089502153,
+  "snowboard": 18.924139531139453,
+  "stroller": 13.94449277502147,
+  "surf": 0.5007315298075415,
+  "tennis": 0.31724004216950275
+ }
+}
