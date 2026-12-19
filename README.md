@@ -1,8 +1,8 @@
-# Object-centric learning with developmental constraints (STEVE)
+Object-centric learning with developmental constraints (STEVE)
 
 Index number: 258272V
 
-## Phase 1: Task 1 (STEVE on MOVi-A)
+ Phase 1: Task 1 (STEVE on MOVi-A)
 
 STEVE (Singh et al., 2022), authors' code (https://github.com/singhgautam/steve, `evaluate` branch), trained from scratch and tested on MOVi-A with 64x64 input.
 
