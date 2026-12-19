@@ -1,4 +1,4 @@
-Object-centric learning with developmental constraints (STEVE)
+#Object-centric learning with developmental constraints (STEVE)
 
 Index number: 258272V
 
