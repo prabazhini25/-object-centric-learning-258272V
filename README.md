@@ -40,10 +40,10 @@ Note: the lowest validation loss was reached at epoch 43 (1062.8). Afterwards th
 
 Files
 
-`steve_davis_phase2.ipynb` (full code)
-`steve_davis_phase2.log` (complete log)
-`davis_phase2_results.json`
-`davis_split.json` 
+`steve_davis_phase2.ipynb` (full code),
+`steve_davis_phase2.log` (complete log),
+`davis_phase2_results.json`,
+`davis_split.json` ,
 `samples/`
 
 How to reproduce
