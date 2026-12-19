@@ -42,3 +42,95 @@ The model does not segment the DAVIS objects reliably: its overall FG-ARI is bel
 ## Notes
 - Phase 1 result: an earlier shorter run (shortened warmup, about 10,000 steps) gave FG-ARI 0.285, so the model had not yet learned to separate objects.
 - Phase 3 (blur and greyscale, Tasks 2.b and 3) is not part of this submission.
+
+
+## Phase 3 - Developmental constraints (Task 2.b and Task 3)
+
+Index number: 258272V (even). All numbers are on the held-out **test videos**, reported as FG-ARI and mBO (both x100).
+Phase 3 code: `steve_phase3.ipynb` (DAVIS, `DATASET='davis'`), `steve_phase3_co3d.ipynb` (CO3D, same code with `DATASET='co3d'`), `co3d_prepare.ipynb` (CO3D data preparation).
+
+### What was done
+* **Task 2.b (CO3D)**: the second 10 of the 50 CO3D categories (even index): broccoli, cake, car, carrot, cellphone, chair, couch, cup, donut, frisbee. 100 random sequences per category, first 80 train, last 20 test (800 train / 200 test videos). 32 frames per video, stride 2, resized to 64x64. 4 slots.
+* **Task 3a**: STEVE trained and tested on blurred videos (Gaussian blur, sigma = 2.0 px on the 64x64 frame).
+* **Task 3b**: STEVE trained and tested on blurred greyscale videos (blur, then saturation 0).
+* **Task 3c**: the 3a model is fine-tuned in 5 stages. Blur sigma = 2.0 x (1 - i/5) = 1.6, 1.2, 0.8, 0.4, 0.0 and colour fully present. The last stage is sharp colour video. Tested on sharp colour video.
+* Segmentation masks (ground truth) are always the original ones. Each model is additionally tested under all three input conditions (sharp / blur / grey+blur).
+* The schedule is my own design, inspired by Cai et al. (2026, CATDiet) and Jinsi et al. (2023). It is not a reproduction of their code.
+
+### Results - DAVIS 2017 (18 test videos, 9 slots)
+
+Headline = each model tested on the condition it was trained for (3c: sharp).
+
+| Run | Trained on | Test condition | FG-ARI | mBO |
+|---|---|---|---|---|
+| Phase 2 STEVE (38000 steps) | sharp | sharp | 5.68 | 13.44 |
+| 3a | blur | blur | 7.91 | 15.03 |
+| 3b | blur + grey | blur + grey | 11.64 | 19.41 |
+| 3c | blur -> sharp, colour | sharp | 8.74 | 15.08 |
+| One-slot baseline | - | - | 17.91 | 4.77 |
+
+Cross-condition (FG-ARI / mBO), columns = test condition:
+
+| Run | sharp | blur | grey + blur |
+|---|---|---|---|
+| 3a | 6.9 / 14.5 | 7.9 / 15.0 | 9.9 / 15.5 |
+| 3b | 5.8 / 15.4 | 9.3 / 17.5 | 11.6 / 19.4 |
+| 3c | 8.7 / 15.1 | 9.2 / 15.0 | 10.1 / 15.3 |
+
+ARI including background: 3a 1.52, 3b 2.75, 3c 1.69.
+
+### Results - CO3D (200 test videos, 4 slots)
+
+| Run | Trained on | Test condition | FG-ARI | mBO |
+|---|---|---|---|---|
+| base | sharp | sharp | 3.20 | 50.60 |
+| 3a | blur | blur | 6.30 | 49.42 |
+| 3b | blur + grey | blur + grey | 2.60 | 40.75 |
+| 3c | blur -> sharp, colour | sharp | 3.60 | 51.76 |
+| One-slot baseline | - | - | 100.0 | 22.52 |
+
+Cross-condition (FG-ARI / mBO), columns = test condition:
+
+| Run | sharp | blur | grey + blur |
+|---|---|---|---|
+| base | 3.2 / 50.6 | 2.9 / 48.5 | 1.1 / 40.4 |
+| 3a | 7.6 / 48.0 | 6.3 / 49.4 | 1.8 / 40.8 |
+| 3b | 1.9 / 38.6 | 2.8 / 40.1 | 2.6 / 40.8 |
+| 3c | 3.6 / 51.8 | 4.4 / 49.9 | 1.6 / 40.8 |
+
+ARI including background: base 13.48, 3a 13.63, 3b 10.15, 3c 15.16.
+
+### How to read these numbers (limitations)
+* **CO3D has one foreground object per frame.** FG-ARI is therefore degenerate: a one-slot model gets 100. A 4-slot model that splits the object into parts is punished heavily. For CO3D, mBO and ARI including background are more meaningful, and the one-slot mBO (22.52) is the reference.
+* **Differences between runs are small.** One seed, 18 (DAVIS) or 200 (CO3D) test videos. Statements such as "3b is best on DAVIS" are trends, not significant results.
+* **DAVIS:** training on blurred greyscale input (3b) gave the highest FG-ARI and mBO under its own condition. On CO3D the opposite happened: 3b is clearly lowest. On CO3D, mBO under grey+blur is about 40.8 for every model, which suggests that value is close to what a trivial partition gives, so it should not be read as good segmentation.
+* **3c** is about the same as the sharp base on CO3D (mBO 51.76 vs 50.60) and slightly better than 3a on DAVIS (8.74 vs 6.9 on sharp input). The gain from the gradual schedule is therefore at most small here.
+* **Training length is not equal to Phase 2.** Phase 2 used 38000 steps. Phase 3 used about 15000 steps (DAVIS) and about 10000 steps (CO3D) because of the GPU quota, so Phase 2 and Phase 3 DAVIS numbers are not directly comparable. The last checkpoint is used, not the best validation checkpoint.
+* The category order (second block of 10 in the alphabetical list of the 50 CO3D v1 categories) is my interpretation of "even index" and has not been confirmed.
+
+### Training configuration
+
+| | DAVIS | CO3D |
+|---|---|---|
+| Image size | 64x64 | 64x64 |
+| Slots | 9 | 4 |
+| Train videos | 61 (+11 validation) | 680 (+120 validation) |
+| Test videos | 18 | 200 |
+| Steps per epoch | 235 | 283 |
+| Epochs (base / 3a / 3b) | 64 (about 15000 steps) | 36 (about 10000 steps) |
+| 3c fine-tuning | 25 epochs, 5 stages x 5 | 15 epochs, 5 stages x 3 |
+| LR warmup = tau steps | 12000 | 8000 |
+| LR half life | 98684 | 65789 |
+| Batch size | 24 | 24 |
+| Seed | 258272 | 258272 |
+
+The full configuration of each run is saved in `davis_phase3_config.json` and `co3d_phase3_config.json`; the metrics are in `davis_phase3_results.json` and `co3d_phase3_results.json`.
+
+### Reproduce
+1. **CO3D data (once):** on Kaggle, run `co3d_prepare.ipynb` (CPU, Internet on). It downloads only the needed frames and masks and writes `co3d64/`.
+2. **DAVIS:** new Kaggle notebook, import `steve_phase3.ipynb`, add the dataset `davis2017-unsup`, keep `DATASET='davis'`, `RUNS=['3a','3b','3c']`, `STEPS=15000`, `FT_STEPS=6000`. Accelerator GPU T4 x2, Internet on, Save Version -> Save & Run All (Commit). About 6 hours.
+3. **CO3D:** import `steve_phase3_co3d.ipynb`, add the output of the preparation notebook as input (`DATASET='co3d'`, `RUNS=['base','3a','3b','3c']`, `STEPS=10000`, `FT_STEPS=4000`). About 6 hours.
+4. The notebooks clone the authors' STEVE code (`singhgautam/steve`, branch `evaluate`), patch the data loader to apply the blur / greyscale and run `train.py` and the evaluation.
+
+### Sample segmentations
+`samples/` contains, for each run, the segmentation of four fixed test videos (`davis_<run>_<video>.png`, `co3d_<run>_<video>.png`).
