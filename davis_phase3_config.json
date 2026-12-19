@@ -1,0 +1,17 @@
+{
+ "dataset": "davis",
+ "num_slots": 9,
+ "steps_per_epoch": 235,
+ "epochs_main": 64,
+ "epochs_ft": 26,
+ "steps": 15000,
+ "ft_steps": 6000,
+ "sigma0": 2.0,
+ "k_stages": 5,
+ "init_3c": "3a",
+ "schedule": {
+  "lr_warmup_steps": 12000,
+  "tau_steps": 12000,
+  "lr_half_life": 98684
+ }
+}

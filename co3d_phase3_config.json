@@ -1,0 +1,17 @@
+{
+ "dataset": "co3d",
+ "num_slots": 4,
+ "steps_per_epoch": 283,
+ "epochs_main": 36,
+ "epochs_ft": 15,
+ "steps": 10000,
+ "ft_steps": 4000,
+ "sigma0": 2.0,
+ "k_stages": 5,
+ "init_3c": "3a",
+ "schedule": {
+  "lr_warmup_steps": 8000,
+  "tau_steps": 8000,
+  "lr_half_life": 65789
+ }
+}
