@@ -91,11 +91,11 @@ ARI including background: 3a 1.52, 3b 2.75, 3c 1.69.
 
 | Run | Trained on | Test condition | FG-ARI | mBO |
 |---|---|---|---|---|
-| base | sharp | sharp | 3.20 | 50.60 |
-| 3a | blur | blur | 6.30 | 49.42 |
-| 3b | blur + grey | blur + grey | 2.60 | 40.75 |
-| 3c | blur -> sharp, colour | sharp | 3.60 | 51.76 |
-| One-slot baseline | - | - | 100.0 | 22.52 |
+| base | sharp | sharp | 3.2 | 50.60 |
+| 3a | blur | blur | 6.3 | 49.42 |
+| 3b | blur + grey | blur + grey | 2.6 | 40.75 |
+| 3c | blur -> sharp, colour | sharp | 3.6 | 51.76 |
+| One-slot baseline | - | - | 100 | 22.52 |
 
 Cross-condition (FG-ARI / mBO), columns = test condition:
 
@@ -106,12 +106,14 @@ Cross-condition (FG-ARI / mBO), columns = test condition:
 | 3b | 1.9 / 38.6 | 2.8 / 40.1 | 2.6 / 40.8 |
 | 3c | 3.6 / 51.8 | 4.4 / 49.9 | 1.6 / 40.8 |
 
+Note: CO3D FG-ARI values are stored with one decimal in `co3d_phase3_results.json`.
+
 ARI including background: base 13.48, 3a 13.63, 3b 10.15, 3c 15.16.
 
 ### How to read these numbers (limitations)
 * **CO3D has one foreground object per frame.** FG-ARI is therefore degenerate: a one-slot model gets 100. A 4-slot model that splits the object into parts is punished heavily. For CO3D, mBO and ARI including background are more meaningful, and the one-slot mBO (22.52) is the reference.
 * **Differences between runs are small.** One seed, 18 (DAVIS) or 200 (CO3D) test videos. Statements such as "3b is best on DAVIS" are trends, not significant results.
-* **DAVIS:** training on blurred greyscale input (3b) gave the highest FG-ARI and mBO under its own condition. On CO3D the opposite happened: 3b is clearly lowest. On CO3D, mBO under grey+blur is about 40.8 for every model, which suggests that value is close to what a trivial partition gives, so it should not be read as good segmentation.
+* **DAVIS:** training on blurred greyscale input (3b) gave the highest FG-ARI and mBO under its own condition. On CO3D the opposite happened: 3b is clearly lowest. On CO3D, mBO under grey+blur is about 40.4-40.8 for every model, which suggests that value is close to what a trivial partition gives, so it should not be read as good segmentation.
 * **3c** is about the same as the sharp base on CO3D (mBO 51.76 vs 50.60) and slightly better than 3a on DAVIS (8.74 vs 6.9 on sharp input). The gain from the gradual schedule is therefore at most small here.
 * **Training length is not equal to Phase 2.** Phase 2 used 38000 steps. Phase 3 used about 15000 steps (DAVIS) and about 10000 steps (CO3D) because of the GPU quota, so Phase 2 and Phase 3 DAVIS numbers are not directly comparable. The last checkpoint is used, not the best validation checkpoint.
 * The category order (second block of 10 in the alphabetical list of the 50 CO3D v1 categories) is my interpretation of "even index" and has not been confirmed.
